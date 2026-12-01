@@ -1,0 +1,89 @@
+{
+  "generated_at_utc": "2026-11-26T15:06:39.220661+00:00",
+  "total_mutations": 8,
+  "killed": 8,
+  "pending_impl": 0,
+  "all_8_killed": true,
+  "outcomes": [
+    {
+      "mutation_id": "M1",
+      "target_module": "detectors.py (B1)",
+      "fault_description": "B1 threshold mutated from `count >= K` to `count > K`",
+      "probe_name": "A01-01 (exact 5 failures)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_equal=True; mutant_missing=1, mutant_extra=0, duplicate_actual=False"
+    },
+    {
+      "mutation_id": "M2",
+      "target_module": "detectors.py (B1)",
+      "fault_description": "B1 boundary mutated to exclude exact 600s (`<= t - W`)",
+      "probe_name": "A01-03 (exact 600s span)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_equal=True; mutant_missing=1, mutant_extra=0, duplicate_actual=False"
+    },
+    {
+      "mutation_id": "M3",
+      "target_module": "detectors.py (B1)",
+      "fault_description": "B1 identity grouping ignores `source_ip` (username only)",
+      "probe_name": "A01-04 (4 fails ip1 + 1 fail ip2)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_equal=True; mutant_missing=0, mutant_extra=1, duplicate_actual=False"
+    },
+    {
+      "mutation_id": "M4",
+      "target_module": "detectors.py (B1)",
+      "fault_description": "B1 counts same-second records row-by-row instead of grouping by timestamp",
+      "probe_name": "A01-03 bonus ② (same-second 6th failure)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_equal=True; mutant_missing=0, mutant_extra=1, duplicate_actual=False"
+    },
+    {
+      "mutation_id": "M5",
+      "target_module": "preprocess.py",
+      "fault_description": "Disable exact retransmission deduplication on identical `log_id`",
+      "probe_name": "4 unique logs + 1 exact retransmission (must not reach K=5)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_unique=4, mutant_unique=5"
+    },
+    {
+      "mutation_id": "M6",
+      "target_module": "preprocess.py",
+      "fault_description": "Deduplicate distinct `log_id`s by identical business payload",
+      "probe_name": "5 distinct log_ids at identical second (must keep all 5)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_unique=5, mutant_unique=1"
+    },
+    {
+      "mutation_id": "M7",
+      "target_module": "aggregate.py (B2)",
+      "fault_description": "B2 force-merges disjoint B1 signals of the same identity",
+      "probe_name": "T08_two_bursts_gap_601s (2 disjoint bursts -> must stay 2 events)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_events=2, oracle_events=2, mutant_events=1"
+    },
+    {
+      "mutation_id": "M8",
+      "target_module": "evaluation.py (D4 matcher)",
+      "fault_description": "Matcher double-counts TP when 1 prediction overlaps 2 gold events at IoU >= 0.50",
+      "probe_name": "A01-06 overmerge (1 pred vs 2 gold at IoU=0.50 -> must cap at TP=1)",
+      "baseline_passed": true,
+      "mutant_killed": true,
+      "status": "KILLED",
+      "evidence": "baseline_tp=1 (fp=0, fn=1), mutant_tp=2"
+    }
+  ]
+}

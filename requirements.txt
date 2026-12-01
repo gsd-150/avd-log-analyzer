@@ -1,0 +1,6 @@
+# Python 3.14 only. These are the exact versions used for project verification.
+streamlit==1.59.2
+pandas==3.0.3
+openai==2.45.0
+python-dotenv==1.2.2
+pytest==9.1.1

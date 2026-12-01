@@ -1,0 +1,11 @@
+row_id,log_id,timestamp,username,source_ip,status,device
+A01-06-R01,A01-06-L01,2026-10-28T09:01:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R02,A01-06-L02,2026-10-28T09:02:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R03,A01-06-L03,2026-10-28T09:03:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R04,A01-06-L04,2026-10-28T09:04:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R05,A01-06-L05,2026-10-28T09:05:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R06,A01-06-L06,2026-10-28T09:10:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R07,A01-06-L07,2026-10-28T09:11:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R08,A01-06-L08,2026-10-28T09:12:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R09,A01-06-L09,2026-10-28T09:13:00Z,alice,192.0.2.10,Failed,Windows
+A01-06-R10,A01-06-L10,2026-10-28T09:14:00Z,alice,192.0.2.10,Failed,Windows

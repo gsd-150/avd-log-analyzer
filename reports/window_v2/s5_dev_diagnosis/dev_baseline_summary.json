@@ -1,0 +1,2698 @@
+{
+  "generated_at_utc": "2026-11-26T15:10:26.284661+00:00",
+  "split": "dev",
+  "oracle_audit": {
+    "split_dir": "data/window_v2/dev",
+    "scenario_count": 80,
+    "audit_failures": 0,
+    "samples": [],
+    "pass": true
+  },
+  "review_sample_24_ids": [
+    "DEV-F1-01",
+    "DEV-F1-05",
+    "DEV-F1-10",
+    "DEV-F2-01",
+    "DEV-F2-05",
+    "DEV-F2-10",
+    "DEV-F3-01",
+    "DEV-F3-05",
+    "DEV-F3-10",
+    "DEV-F4-01",
+    "DEV-F4-05",
+    "DEV-F4-10",
+    "DEV-F5-01",
+    "DEV-F5-05",
+    "DEV-F5-10",
+    "DEV-F6-01",
+    "DEV-F6-05",
+    "DEV-F6-10",
+    "DEV-F7-01",
+    "DEV-F7-05",
+    "DEV-F7-10",
+    "DEV-F8-01",
+    "DEV-F8-05",
+    "DEV-F8-10"
+  ],
+  "primary_iou_050": {
+    "B0": {
+      "overall": {
+        "scenario_count": 80,
+        "normal_scenario_count": 13,
+        "normal_scenarios_with_alarm": 0,
+        "normal_false_alarm_rate": 0.0,
+        "tp": 41,
+        "fp": 25,
+        "fn": 46,
+        "micro_precision": 0.6212121212121212,
+        "micro_recall": 0.47126436781609193,
+        "micro_f1": 0.5359477124183006,
+        "total_gold_events": 87,
+        "total_pred_events": 66,
+        "total_duplicate_alerts": 25,
+        "total_overmerge_candidates": 2,
+        "total_split_gold_events": 12,
+        "mean_support_coverage": 0.5362938840824898
+      },
+      "by_family": {
+        "F1": {
+          "scenario_count": 10,
+          "normal_scenario_count": 10,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 0.0,
+          "micro_recall": 0.0,
+          "micro_f1": 0.0,
+          "total_gold_events": 0,
+          "total_pred_events": 0,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 0.0
+        },
+        "F2": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 1.0,
+          "micro_recall": 1.0,
+          "micro_f1": 1.0,
+          "total_gold_events": 10,
+          "total_pred_events": 10,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        },
+        "F3": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "micro_precision": 0.0,
+          "micro_recall": 0.0,
+          "micro_f1": 0.0,
+          "total_gold_events": 10,
+          "total_pred_events": 0,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 0.0
+        },
+        "F4": {
+          "scenario_count": 10,
+          "normal_scenario_count": 3,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 1,
+          "fp": 0,
+          "fn": 6,
+          "micro_precision": 1.0,
+          "micro_recall": 0.14285714285714285,
+          "micro_f1": 0.25,
+          "total_gold_events": 7,
+          "total_pred_events": 1,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 0.14285714285714285
+        },
+        "F5": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 2,
+          "fp": 25,
+          "fn": 8,
+          "micro_precision": 0.07407407407407407,
+          "micro_recall": 0.2,
+          "micro_f1": 0.10810810810810811,
+          "total_gold_events": 10,
+          "total_pred_events": 27,
+          "total_duplicate_alerts": 25,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 9,
+          "mean_support_coverage": 0.8992885375494071
+        },
+        "F6": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 19,
+          "fp": 0,
+          "fn": 1,
+          "micro_precision": 1.0,
+          "micro_recall": 0.95,
+          "micro_f1": 0.9743589743589743,
+          "total_gold_events": 20,
+          "total_pred_events": 19,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 2,
+          "total_split_gold_events": 3,
+          "mean_support_coverage": 0.9630952380952381
+        },
+        "F7": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 2,
+          "fp": 0,
+          "fn": 18,
+          "micro_precision": 1.0,
+          "micro_recall": 0.1,
+          "micro_f1": 0.18181818181818182,
+          "total_gold_events": 20,
+          "total_pred_events": 2,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 0.05555555555555556
+        },
+        "F8": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 7,
+          "fp": 0,
+          "fn": 3,
+          "micro_precision": 1.0,
+          "micro_recall": 0.7,
+          "micro_f1": 0.8235294117647058,
+          "total_gold_events": 10,
+          "total_pred_events": 7,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 0.6291666666666667
+        }
+      },
+      "overmerge_cases": [
+        {
+          "scenario_id": "DEV-F6-01",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_210s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B0-0001",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  4,
+                  7,
+                  0.5714285714285714
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-02",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_270s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B0-0001",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  7,
+                  7,
+                  1.0
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  2,
+                  7,
+                  0.2857142857142857
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "split_cases": [
+        {
+          "scenario_id": "DEV-F5-02",
+          "family": "F5",
+          "pattern_tag": "long_activity_17m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-02-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-03",
+          "family": "F5",
+          "pattern_tag": "long_activity_20m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-03-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-04",
+          "family": "F5",
+          "pattern_tag": "long_activity_23m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-04-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-05",
+          "family": "F5",
+          "pattern_tag": "long_activity_26m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-05-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-06",
+          "family": "F5",
+          "pattern_tag": "long_activity_29m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-06-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002",
+                "B0-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-07",
+          "family": "F5",
+          "pattern_tag": "long_activity_32m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-07-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002",
+                "B0-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-08",
+          "family": "F5",
+          "pattern_tag": "long_activity_35m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-08-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002",
+                "B0-0003",
+                "B0-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-09",
+          "family": "F5",
+          "pattern_tag": "long_activity_38m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-09-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002",
+                "B0-0003",
+                "B0-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-10",
+          "family": "F5",
+          "pattern_tag": "long_activity_41m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-10-E1",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002",
+                "B0-0003",
+                "B0-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-02",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_270s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-02-E2",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-03",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_300s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-03-E2",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-04",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_360s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-04-E2",
+              "overlapping_pred_ids": [
+                "B0-0001",
+                "B0-0002"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "B1": {
+      "overall": {
+        "scenario_count": 80,
+        "normal_scenario_count": 13,
+        "normal_scenarios_with_alarm": 0,
+        "normal_false_alarm_rate": 0.0,
+        "tp": 80,
+        "fp": 241,
+        "fn": 7,
+        "micro_precision": 0.24922118380062305,
+        "micro_recall": 0.9195402298850575,
+        "micro_f1": 0.39215686274509803,
+        "total_gold_events": 87,
+        "total_pred_events": 321,
+        "total_duplicate_alerts": 241,
+        "total_overmerge_candidates": 26,
+        "total_split_gold_events": 55,
+        "mean_support_coverage": 1.0
+      },
+      "by_family": {
+        "F1": {
+          "scenario_count": 10,
+          "normal_scenario_count": 10,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 0.0,
+          "micro_recall": 0.0,
+          "micro_f1": 0.0,
+          "total_gold_events": 0,
+          "total_pred_events": 0,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 0.0
+        },
+        "F2": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 17,
+          "fn": 0,
+          "micro_precision": 0.37037037037037035,
+          "micro_recall": 1.0,
+          "micro_f1": 0.5405405405405406,
+          "total_gold_events": 10,
+          "total_pred_events": 27,
+          "total_duplicate_alerts": 17,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 8,
+          "mean_support_coverage": 1.0
+        },
+        "F3": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 3,
+          "fn": 0,
+          "micro_precision": 0.7692307692307693,
+          "micro_recall": 1.0,
+          "micro_f1": 0.8695652173913043,
+          "total_gold_events": 10,
+          "total_pred_events": 13,
+          "total_duplicate_alerts": 3,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 3,
+          "mean_support_coverage": 1.0
+        },
+        "F4": {
+          "scenario_count": 10,
+          "normal_scenario_count": 3,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 7,
+          "fp": 1,
+          "fn": 0,
+          "micro_precision": 0.875,
+          "micro_recall": 1.0,
+          "micro_f1": 0.9333333333333333,
+          "total_gold_events": 7,
+          "total_pred_events": 8,
+          "total_duplicate_alerts": 1,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 1,
+          "mean_support_coverage": 1.0
+        },
+        "F5": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 3,
+          "fp": 138,
+          "fn": 7,
+          "micro_precision": 0.02127659574468085,
+          "micro_recall": 0.3,
+          "micro_f1": 0.039735099337748346,
+          "total_gold_events": 10,
+          "total_pred_events": 141,
+          "total_duplicate_alerts": 138,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 10,
+          "mean_support_coverage": 1.0
+        },
+        "F6": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 20,
+          "fp": 43,
+          "fn": 0,
+          "micro_precision": 0.31746031746031744,
+          "micro_recall": 1.0,
+          "micro_f1": 0.4819277108433735,
+          "total_gold_events": 20,
+          "total_pred_events": 63,
+          "total_duplicate_alerts": 43,
+          "total_overmerge_candidates": 26,
+          "total_split_gold_events": 18,
+          "mean_support_coverage": 1.0
+        },
+        "F7": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 20,
+          "fp": 23,
+          "fn": 0,
+          "micro_precision": 0.46511627906976744,
+          "micro_recall": 1.0,
+          "micro_f1": 0.6349206349206349,
+          "total_gold_events": 20,
+          "total_pred_events": 43,
+          "total_duplicate_alerts": 23,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 10,
+          "mean_support_coverage": 1.0
+        },
+        "F8": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 16,
+          "fn": 0,
+          "micro_precision": 0.38461538461538464,
+          "micro_recall": 1.0,
+          "micro_f1": 0.5555555555555556,
+          "total_gold_events": 10,
+          "total_pred_events": 26,
+          "total_duplicate_alerts": 16,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 5,
+          "mean_support_coverage": 1.0
+        }
+      },
+      "overmerge_cases": [
+        {
+          "scenario_id": "DEV-F6-01",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_210s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B1-0004",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  2,
+                  7,
+                  0.2857142857142857
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0005",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  3,
+                  7,
+                  0.42857142857142855
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0006",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  4,
+                  7,
+                  0.5714285714285714
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0007",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  5,
+                  7,
+                  0.7142857142857143
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0008",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  6,
+                  7,
+                  0.8571428571428571
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0009",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  4,
+                  6,
+                  0.6666666666666666
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  7,
+                  7,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-02",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_270s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B1-0005",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  7,
+                  7,
+                  1.0
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  2,
+                  7,
+                  0.2857142857142857
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0006",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  7,
+                  7,
+                  1.0
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  3,
+                  7,
+                  0.42857142857142855
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0007",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  7,
+                  7,
+                  1.0
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  4,
+                  7,
+                  0.5714285714285714
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0008",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  6,
+                  7,
+                  0.8571428571428571
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  5,
+                  7,
+                  0.7142857142857143
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0009",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  5,
+                  7,
+                  0.7142857142857143
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  6,
+                  7,
+                  0.8571428571428571
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0010",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  4,
+                  7,
+                  0.5714285714285714
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  7,
+                  7,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-03",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_300s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B1-0004",
+              "group_key": [
+                "dave",
+                "198.51.100.10"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-03-E1",
+                "DEV-F6-03-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-03-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-03-E2",
+                  2,
+                  6,
+                  0.3333333333333333
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0005",
+              "group_key": [
+                "dave",
+                "198.51.100.10"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-03-E1",
+                "DEV-F6-03-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-03-E1",
+                  5,
+                  6,
+                  0.8333333333333334
+                ],
+                [
+                  "DEV-F6-03-E2",
+                  3,
+                  6,
+                  0.5
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0006",
+              "group_key": [
+                "dave",
+                "198.51.100.10"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-03-E1",
+                "DEV-F6-03-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-03-E1",
+                  5,
+                  6,
+                  0.8333333333333334
+                ],
+                [
+                  "DEV-F6-03-E2",
+                  4,
+                  6,
+                  0.6666666666666666
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0007",
+              "group_key": [
+                "dave",
+                "198.51.100.10"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-03-E1",
+                "DEV-F6-03-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-03-E1",
+                  4,
+                  6,
+                  0.6666666666666666
+                ],
+                [
+                  "DEV-F6-03-E2",
+                  5,
+                  6,
+                  0.8333333333333334
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0008",
+              "group_key": [
+                "dave",
+                "198.51.100.10"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-03-E1",
+                "DEV-F6-03-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-03-E1",
+                  2,
+                  6,
+                  0.3333333333333333
+                ],
+                [
+                  "DEV-F6-03-E2",
+                  6,
+                  6,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-04",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_360s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B1-0003",
+              "group_key": [
+                "grace",
+                "198.51.100.21"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-04-E1",
+                "DEV-F6-04-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-04-E1",
+                  5,
+                  5,
+                  1.0
+                ],
+                [
+                  "DEV-F6-04-E2",
+                  2,
+                  7,
+                  0.2857142857142857
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0004",
+              "group_key": [
+                "grace",
+                "198.51.100.21"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-04-E1",
+                "DEV-F6-04-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-04-E1",
+                  4,
+                  5,
+                  0.8
+                ],
+                [
+                  "DEV-F6-04-E2",
+                  3,
+                  7,
+                  0.42857142857142855
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0005",
+              "group_key": [
+                "grace",
+                "198.51.100.21"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-04-E1",
+                "DEV-F6-04-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-04-E1",
+                  4,
+                  5,
+                  0.8
+                ],
+                [
+                  "DEV-F6-04-E2",
+                  4,
+                  7,
+                  0.5714285714285714
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0006",
+              "group_key": [
+                "grace",
+                "198.51.100.21"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-04-E1",
+                "DEV-F6-04-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-04-E1",
+                  3,
+                  5,
+                  0.6
+                ],
+                [
+                  "DEV-F6-04-E2",
+                  5,
+                  7,
+                  0.7142857142857143
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0007",
+              "group_key": [
+                "grace",
+                "198.51.100.21"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-04-E1",
+                "DEV-F6-04-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-04-E1",
+                  2,
+                  5,
+                  0.4
+                ],
+                [
+                  "DEV-F6-04-E2",
+                  6,
+                  7,
+                  0.8571428571428571
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-05",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_420s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B1-0003",
+              "group_key": [
+                "frank",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-05-E1",
+                "DEV-F6-05-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-05-E1",
+                  4,
+                  5,
+                  0.8
+                ],
+                [
+                  "DEV-F6-05-E2",
+                  2,
+                  7,
+                  0.2857142857142857
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0004",
+              "group_key": [
+                "frank",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-05-E1",
+                "DEV-F6-05-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-05-E1",
+                  3,
+                  5,
+                  0.6
+                ],
+                [
+                  "DEV-F6-05-E2",
+                  3,
+                  7,
+                  0.42857142857142855
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0005",
+              "group_key": [
+                "frank",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-05-E1",
+                "DEV-F6-05-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-05-E1",
+                  2,
+                  5,
+                  0.4
+                ],
+                [
+                  "DEV-F6-05-E2",
+                  4,
+                  7,
+                  0.5714285714285714
+                ]
+              ]
+            },
+            {
+              "pred_event_id": "B1-0006",
+              "group_key": [
+                "frank",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-05-E1",
+                "DEV-F6-05-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-05-E1",
+                  2,
+                  5,
+                  0.4
+                ],
+                [
+                  "DEV-F6-05-E2",
+                  5,
+                  7,
+                  0.7142857142857143
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "split_cases": [
+        {
+          "scenario_id": "DEV-F2-02",
+          "family": "F2",
+          "pattern_tag": "in_bucket_6_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-02-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F2-03",
+          "family": "F2",
+          "pattern_tag": "in_bucket_8_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-03-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F2-04",
+          "family": "F2",
+          "pattern_tag": "in_bucket_7_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-04-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F2-05",
+          "family": "F2",
+          "pattern_tag": "in_bucket_7_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-05-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F2-06",
+          "family": "F2",
+          "pattern_tag": "in_bucket_7_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-06-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F2-08",
+          "family": "F2",
+          "pattern_tag": "in_bucket_8_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-08-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F2-09",
+          "family": "F2",
+          "pattern_tag": "in_bucket_8_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-09-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F2-10",
+          "family": "F2",
+          "pattern_tag": "in_bucket_6_fails",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F2-10-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F3-05",
+          "family": "F3",
+          "pattern_tag": "cross_bucket_3_plus_3",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F3-05-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F3-06",
+          "family": "F3",
+          "pattern_tag": "cross_bucket_2_plus_4",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F3-06-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F3-07",
+          "family": "F3",
+          "pattern_tag": "cross_bucket_4_plus_2",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F3-07-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F4-10",
+          "family": "F4",
+          "pattern_tag": "cross_bucket_6_fails_tie",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F4-10-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-01",
+          "family": "F5",
+          "pattern_tag": "long_activity_14m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-01-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-02",
+          "family": "F5",
+          "pattern_tag": "long_activity_17m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-02-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-03",
+          "family": "F5",
+          "pattern_tag": "long_activity_20m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-03-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-04",
+          "family": "F5",
+          "pattern_tag": "long_activity_23m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-04-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-05",
+          "family": "F5",
+          "pattern_tag": "long_activity_26m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-05-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011",
+                "B1-0012"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-06",
+          "family": "F5",
+          "pattern_tag": "long_activity_29m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-06-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011",
+                "B1-0012",
+                "B1-0013"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-07",
+          "family": "F5",
+          "pattern_tag": "long_activity_32m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-07-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011",
+                "B1-0012",
+                "B1-0013",
+                "B1-0014",
+                "B1-0015",
+                "B1-0016",
+                "B1-0017",
+                "B1-0018",
+                "B1-0019",
+                "B1-0020"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-08",
+          "family": "F5",
+          "pattern_tag": "long_activity_35m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-08-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011",
+                "B1-0012",
+                "B1-0013",
+                "B1-0014",
+                "B1-0015",
+                "B1-0016",
+                "B1-0017",
+                "B1-0018",
+                "B1-0019",
+                "B1-0020",
+                "B1-0021",
+                "B1-0022"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-09",
+          "family": "F5",
+          "pattern_tag": "long_activity_38m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-09-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011",
+                "B1-0012",
+                "B1-0013",
+                "B1-0014",
+                "B1-0015",
+                "B1-0016",
+                "B1-0017"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F5-10",
+          "family": "F5",
+          "pattern_tag": "long_activity_41m",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F5-10-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010",
+                "B1-0011",
+                "B1-0012",
+                "B1-0013",
+                "B1-0014",
+                "B1-0015",
+                "B1-0016",
+                "B1-0017",
+                "B1-0018",
+                "B1-0019"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-01",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_210s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-01-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-01-E2",
+              "overlapping_pred_ids": [
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-02",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_270s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-02-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-02-E2",
+              "overlapping_pred_ids": [
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008",
+                "B1-0009",
+                "B1-0010"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-03",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_300s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-03-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-03-E2",
+              "overlapping_pred_ids": [
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-04",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_360s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-04-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-04-E2",
+              "overlapping_pred_ids": [
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-05",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_420s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-05-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-05-E2",
+              "overlapping_pred_ids": [
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005",
+                "B1-0006",
+                "B1-0007",
+                "B1-0008"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-06",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_480s_bridge",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-06-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-06-E2",
+              "overlapping_pred_ids": [
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-08",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_630s_separated",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-08-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-08-E2",
+              "overlapping_pred_ids": [
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-09",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_720s_separated",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-09-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-09-E2",
+              "overlapping_pred_ids": [
+                "B1-0003",
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-10",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_840s_separated",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F6-10-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            },
+            {
+              "gold_event_id": "DEV-F6-10-E2",
+              "overlapping_pred_ids": [
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-01",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-01-E2",
+              "overlapping_pred_ids": [
+                "B1-0002",
+                "B1-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-02",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-02-E2",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-03",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-03-E2",
+              "overlapping_pred_ids": [
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-04",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-04-E2",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-05",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-05-E2",
+              "overlapping_pred_ids": [
+                "B1-0002",
+                "B1-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-06",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-06-E2",
+              "overlapping_pred_ids": [
+                "B1-0002",
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-07",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-07-E2",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-08",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-08-E2",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-09",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-09-E2",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F7-10",
+          "family": "F7",
+          "pattern_tag": "multi_identity_2active_2decoy",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F7-10-E2",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F8-03",
+          "family": "F8",
+          "pattern_tag": "mixed_success_bg_cross",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F8-03-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F8-06",
+          "family": "F8",
+          "pattern_tag": "mixed_success_bg_inbucket",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F8-06-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F8-07",
+          "family": "F8",
+          "pattern_tag": "mixed_success_bg_cross",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F8-07-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F8-08",
+          "family": "F8",
+          "pattern_tag": "mixed_success_bg_inbucket",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F8-08-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002"
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F8-10",
+          "family": "F8",
+          "pattern_tag": "mixed_success_bg_inbucket",
+          "splits": [
+            {
+              "gold_event_id": "DEV-F8-10-E1",
+              "overlapping_pred_ids": [
+                "B1-0001",
+                "B1-0002",
+                "B1-0003",
+                "B1-0004",
+                "B1-0005"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "B2": {
+      "overall": {
+        "scenario_count": 80,
+        "normal_scenario_count": 13,
+        "normal_scenarios_with_alarm": 0,
+        "normal_false_alarm_rate": 0.0,
+        "tp": 81,
+        "fp": 0,
+        "fn": 6,
+        "micro_precision": 1.0,
+        "micro_recall": 0.9310344827586207,
+        "micro_f1": 0.9642857142857143,
+        "total_gold_events": 87,
+        "total_pred_events": 81,
+        "total_duplicate_alerts": 0,
+        "total_overmerge_candidates": 6,
+        "total_split_gold_events": 0,
+        "mean_support_coverage": 1.0
+      },
+      "by_family": {
+        "F1": {
+          "scenario_count": 10,
+          "normal_scenario_count": 10,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 0.0,
+          "micro_recall": 0.0,
+          "micro_f1": 0.0,
+          "total_gold_events": 0,
+          "total_pred_events": 0,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 0.0
+        },
+        "F2": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 1.0,
+          "micro_recall": 1.0,
+          "micro_f1": 1.0,
+          "total_gold_events": 10,
+          "total_pred_events": 10,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        },
+        "F3": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 1.0,
+          "micro_recall": 1.0,
+          "micro_f1": 1.0,
+          "total_gold_events": 10,
+          "total_pred_events": 10,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        },
+        "F4": {
+          "scenario_count": 10,
+          "normal_scenario_count": 3,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 1.0,
+          "micro_recall": 1.0,
+          "micro_f1": 1.0,
+          "total_gold_events": 7,
+          "total_pred_events": 7,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        },
+        "F5": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 1.0,
+          "micro_recall": 1.0,
+          "micro_f1": 1.0,
+          "total_gold_events": 10,
+          "total_pred_events": 10,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        },
+        "F6": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 14,
+          "fp": 0,
+          "fn": 6,
+          "micro_precision": 1.0,
+          "micro_recall": 0.7,
+          "micro_f1": 0.8235294117647058,
+          "total_gold_events": 20,
+          "total_pred_events": 14,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 6,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        },
+        "F7": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 20,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 1.0,
+          "micro_recall": 1.0,
+          "micro_f1": 1.0,
+          "total_gold_events": 20,
+          "total_pred_events": 20,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        },
+        "F8": {
+          "scenario_count": 10,
+          "normal_scenario_count": 0,
+          "normal_scenarios_with_alarm": 0,
+          "normal_false_alarm_rate": 0.0,
+          "tp": 10,
+          "fp": 0,
+          "fn": 0,
+          "micro_precision": 1.0,
+          "micro_recall": 1.0,
+          "micro_f1": 1.0,
+          "total_gold_events": 10,
+          "total_pred_events": 10,
+          "total_duplicate_alerts": 0,
+          "total_overmerge_candidates": 0,
+          "total_split_gold_events": 0,
+          "mean_support_coverage": 1.0
+        }
+      },
+      "overmerge_cases": [
+        {
+          "scenario_id": "DEV-F6-01",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_210s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B2-0001",
+              "group_key": [
+                "grace",
+                "192.0.2.11"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-01-E1",
+                "DEV-F6-01-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-01-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-01-E2",
+                  7,
+                  7,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-02",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_270s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B2-0001",
+              "group_key": [
+                "heidi",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-02-E1",
+                "DEV-F6-02-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-02-E1",
+                  7,
+                  7,
+                  1.0
+                ],
+                [
+                  "DEV-F6-02-E2",
+                  7,
+                  7,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-03",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_300s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B2-0001",
+              "group_key": [
+                "dave",
+                "198.51.100.10"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-03-E1",
+                "DEV-F6-03-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-03-E1",
+                  6,
+                  6,
+                  1.0
+                ],
+                [
+                  "DEV-F6-03-E2",
+                  6,
+                  6,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-04",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_360s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B2-0001",
+              "group_key": [
+                "grace",
+                "198.51.100.21"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-04-E1",
+                "DEV-F6-04-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-04-E1",
+                  5,
+                  5,
+                  1.0
+                ],
+                [
+                  "DEV-F6-04-E2",
+                  7,
+                  7,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-05",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_420s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B2-0001",
+              "group_key": [
+                "frank",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-05-E1",
+                "DEV-F6-05-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-05-E1",
+                  5,
+                  5,
+                  1.0
+                ],
+                [
+                  "DEV-F6-05-E2",
+                  7,
+                  7,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "scenario_id": "DEV-F6-06",
+          "family": "F6",
+          "pattern_tag": "two_nearby_gap_480s_bridge",
+          "candidates": [
+            {
+              "pred_event_id": "B2-0001",
+              "group_key": [
+                "dave",
+                "203.0.113.42"
+              ],
+              "covered_gold_ids": [
+                "DEV-F6-06-E1",
+                "DEV-F6-06-E2"
+              ],
+              "per_gold_overlap": [
+                [
+                  "DEV-F6-06-E1",
+                  7,
+                  7,
+                  1.0
+                ],
+                [
+                  "DEV-F6-06-E2",
+                  5,
+                  5,
+                  1.0
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "split_cases": []
+    },
+    "primary_diff_B2_minus_B0_micro_f1": 0.42833800186741366
+  },
+  "sensitivity_iou_030": {
+    "B0": {
+      "scenario_count": 80,
+      "normal_scenario_count": 13,
+      "normal_scenarios_with_alarm": 0,
+      "normal_false_alarm_rate": 0.0,
+      "tp": 46,
+      "fp": 20,
+      "fn": 41,
+      "micro_precision": 0.696969696969697,
+      "micro_recall": 0.5287356321839081,
+      "micro_f1": 0.6013071895424836,
+      "total_gold_events": 87,
+      "total_pred_events": 66,
+      "total_duplicate_alerts": 20,
+      "total_overmerge_candidates": 2,
+      "total_split_gold_events": 12,
+      "mean_support_coverage": 0.5362938840824898
+    },
+    "B1": {
+      "scenario_count": 80,
+      "normal_scenario_count": 13,
+      "normal_scenarios_with_alarm": 0,
+      "normal_false_alarm_rate": 0.0,
+      "tp": 85,
+      "fp": 236,
+      "fn": 2,
+      "micro_precision": 0.26479750778816197,
+      "micro_recall": 0.9770114942528736,
+      "micro_f1": 0.4166666666666667,
+      "total_gold_events": 87,
+      "total_pred_events": 321,
+      "total_duplicate_alerts": 236,
+      "total_overmerge_candidates": 26,
+      "total_split_gold_events": 55,
+      "mean_support_coverage": 1.0
+    },
+    "B2": {
+      "scenario_count": 80,
+      "normal_scenario_count": 13,
+      "normal_scenarios_with_alarm": 0,
+      "normal_false_alarm_rate": 0.0,
+      "tp": 81,
+      "fp": 0,
+      "fn": 6,
+      "micro_precision": 1.0,
+      "micro_recall": 0.9310344827586207,
+      "micro_f1": 0.9642857142857143,
+      "total_gold_events": 87,
+      "total_pred_events": 81,
+      "total_duplicate_alerts": 0,
+      "total_overmerge_candidates": 6,
+      "total_split_gold_events": 0,
+      "mean_support_coverage": 1.0
+    }
+  },
+  "sensitivity_iou_070": {
+    "B0": {
+      "scenario_count": 80,
+      "normal_scenario_count": 13,
+      "normal_scenarios_with_alarm": 0,
+      "normal_false_alarm_rate": 0.0,
+      "tp": 34,
+      "fp": 32,
+      "fn": 53,
+      "micro_precision": 0.5151515151515151,
+      "micro_recall": 0.39080459770114945,
+      "micro_f1": 0.4444444444444444,
+      "total_gold_events": 87,
+      "total_pred_events": 66,
+      "total_duplicate_alerts": 32,
+      "total_overmerge_candidates": 2,
+      "total_split_gold_events": 12,
+      "mean_support_coverage": 0.5362938840824898
+    },
+    "B1": {
+      "scenario_count": 80,
+      "normal_scenario_count": 13,
+      "normal_scenarios_with_alarm": 0,
+      "normal_false_alarm_rate": 0.0,
+      "tp": 76,
+      "fp": 245,
+      "fn": 11,
+      "micro_precision": 0.2367601246105919,
+      "micro_recall": 0.8735632183908046,
+      "micro_f1": 0.37254901960784315,
+      "total_gold_events": 87,
+      "total_pred_events": 321,
+      "total_duplicate_alerts": 245,
+      "total_overmerge_candidates": 26,
+      "total_split_gold_events": 55,
+      "mean_support_coverage": 1.0
+    },
+    "B2": {
+      "scenario_count": 80,
+      "normal_scenario_count": 13,
+      "normal_scenarios_with_alarm": 0,
+      "normal_false_alarm_rate": 0.0,
+      "tp": 75,
+      "fp": 6,
+      "fn": 12,
+      "micro_precision": 0.9259259259259259,
+      "micro_recall": 0.8620689655172413,
+      "micro_f1": 0.8928571428571429,
+      "total_gold_events": 87,
+      "total_pred_events": 81,
+      "total_duplicate_alerts": 6,
+      "total_overmerge_candidates": 6,
+      "total_split_gold_events": 0,
+      "mean_support_coverage": 1.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.env
+.venv/
+.venv-*/
+.runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.streamlit/secrets.toml
+.run.lock
+reports/*.csv
+reports/*.md
+!reports/.gitkeep

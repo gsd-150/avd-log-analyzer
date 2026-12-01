@@ -1,0 +1,1017 @@
+{
+  "kind": "AI_worked_examples_not_experimental_results",
+  "results": [
+    {
+      "scenario_id": "A01-01",
+      "b0_buckets": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-01-L01",
+            "A01-01-L02",
+            "A01-01-L03",
+            "A01-01-L04",
+            "A01-01-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        }
+      ],
+      "b1_all_anchors": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:01:00+00:00",
+          "support_log_ids": [
+            "A01-01-L01"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:02:00+00:00",
+          "support_log_ids": [
+            "A01-01-L01",
+            "A01-01-L02"
+          ],
+          "count": 2,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:03:00+00:00",
+          "support_log_ids": [
+            "A01-01-L01",
+            "A01-01-L02",
+            "A01-01-L03"
+          ],
+          "count": 3,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:04:00+00:00",
+          "support_log_ids": [
+            "A01-01-L01",
+            "A01-01-L02",
+            "A01-01-L03",
+            "A01-01-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:05:00+00:00",
+          "support_log_ids": [
+            "A01-01-L01",
+            "A01-01-L02",
+            "A01-01-L03",
+            "A01-01-L04",
+            "A01-01-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        }
+      ],
+      "b2_components": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "input_anchor_times": [
+            "2026-10-28T09:05:00+00:00"
+          ],
+          "support_log_ids": [
+            "A01-01-L01",
+            "A01-01-L02",
+            "A01-01-L03",
+            "A01-01-L04",
+            "A01-01-L05"
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-02",
+      "b0_buckets": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-02-L01",
+            "A01-02-L02"
+          ],
+          "count": 2,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:10:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:20:00+00:00",
+          "support_log_ids": [
+            "A01-02-L03",
+            "A01-02-L04",
+            "A01-02-L05"
+          ],
+          "count": 3,
+          "qualified": false
+        }
+      ],
+      "b1_all_anchors": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:08:00+00:00",
+          "support_log_ids": [
+            "A01-02-L01"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:09:00+00:00",
+          "support_log_ids": [
+            "A01-02-L01",
+            "A01-02-L02"
+          ],
+          "count": 2,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-02-L01",
+            "A01-02-L02",
+            "A01-02-L03"
+          ],
+          "count": 3,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:11:00+00:00",
+          "support_log_ids": [
+            "A01-02-L01",
+            "A01-02-L02",
+            "A01-02-L03",
+            "A01-02-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:12:00+00:00",
+          "support_log_ids": [
+            "A01-02-L01",
+            "A01-02-L02",
+            "A01-02-L03",
+            "A01-02-L04",
+            "A01-02-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        }
+      ],
+      "b2_components": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "input_anchor_times": [
+            "2026-10-28T09:12:00+00:00"
+          ],
+          "support_log_ids": [
+            "A01-02-L01",
+            "A01-02-L02",
+            "A01-02-L03",
+            "A01-02-L04",
+            "A01-02-L05"
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-03",
+      "b0_buckets": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-03-L01",
+            "A01-03-L02",
+            "A01-03-L03",
+            "A01-03-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:10:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:20:00+00:00",
+          "support_log_ids": [
+            "A01-03-L05"
+          ],
+          "count": 1,
+          "qualified": false
+        }
+      ],
+      "b1_all_anchors": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:00:00+00:00",
+          "support_log_ids": [
+            "A01-03-L01"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:02:00+00:00",
+          "support_log_ids": [
+            "A01-03-L01",
+            "A01-03-L02"
+          ],
+          "count": 2,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:04:00+00:00",
+          "support_log_ids": [
+            "A01-03-L01",
+            "A01-03-L02",
+            "A01-03-L03"
+          ],
+          "count": 3,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:06:00+00:00",
+          "support_log_ids": [
+            "A01-03-L01",
+            "A01-03-L02",
+            "A01-03-L03",
+            "A01-03-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-03-L01",
+            "A01-03-L02",
+            "A01-03-L03",
+            "A01-03-L04",
+            "A01-03-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        }
+      ],
+      "b2_components": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "input_anchor_times": [
+            "2026-10-28T09:10:00+00:00"
+          ],
+          "support_log_ids": [
+            "A01-03-L01",
+            "A01-03-L02",
+            "A01-03-L03",
+            "A01-03-L04",
+            "A01-03-L05"
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-04",
+      "b0_buckets": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-04-L01",
+            "A01-04-L02",
+            "A01-04-L03",
+            "A01-04-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.11"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-04-L05"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "bob",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-04-L06"
+          ],
+          "count": 1,
+          "qualified": false
+        }
+      ],
+      "b1_all_anchors": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:01:00+00:00",
+          "support_log_ids": [
+            "A01-04-L01"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:02:00+00:00",
+          "support_log_ids": [
+            "A01-04-L01",
+            "A01-04-L02"
+          ],
+          "count": 2,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:03:00+00:00",
+          "support_log_ids": [
+            "A01-04-L01",
+            "A01-04-L02",
+            "A01-04-L03"
+          ],
+          "count": 3,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:04:00+00:00",
+          "support_log_ids": [
+            "A01-04-L01",
+            "A01-04-L02",
+            "A01-04-L03",
+            "A01-04-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.11"
+          ],
+          "anchor_time": "2026-10-28T09:04:00+00:00",
+          "support_log_ids": [
+            "A01-04-L05"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "bob",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:04:00+00:00",
+          "support_log_ids": [
+            "A01-04-L06"
+          ],
+          "count": 1,
+          "qualified": false
+        }
+      ],
+      "b2_components": []
+    },
+    {
+      "scenario_id": "A01-05",
+      "b0_buckets": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02",
+            "A01-05-L03",
+            "A01-05-L04",
+            "A01-05-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:10:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:20:00+00:00",
+          "support_log_ids": [
+            "A01-05-L06",
+            "A01-05-L07",
+            "A01-05-L08",
+            "A01-05-L09",
+            "A01-05-L10"
+          ],
+          "count": 5,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:20:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:30:00+00:00",
+          "support_log_ids": [
+            "A01-05-L11",
+            "A01-05-L12",
+            "A01-05-L13"
+          ],
+          "count": 3,
+          "qualified": false
+        }
+      ],
+      "b1_all_anchors": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:01:00+00:00",
+          "support_log_ids": [
+            "A01-05-L01"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:03:00+00:00",
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02"
+          ],
+          "count": 2,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:05:00+00:00",
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02",
+            "A01-05-L03"
+          ],
+          "count": 3,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:07:00+00:00",
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02",
+            "A01-05-L03",
+            "A01-05-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:09:00+00:00",
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02",
+            "A01-05-L03",
+            "A01-05-L04",
+            "A01-05-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:11:00+00:00",
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02",
+            "A01-05-L03",
+            "A01-05-L04",
+            "A01-05-L05",
+            "A01-05-L06"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:13:00+00:00",
+          "support_log_ids": [
+            "A01-05-L02",
+            "A01-05-L03",
+            "A01-05-L04",
+            "A01-05-L05",
+            "A01-05-L06",
+            "A01-05-L07"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:15:00+00:00",
+          "support_log_ids": [
+            "A01-05-L03",
+            "A01-05-L04",
+            "A01-05-L05",
+            "A01-05-L06",
+            "A01-05-L07",
+            "A01-05-L08"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:17:00+00:00",
+          "support_log_ids": [
+            "A01-05-L04",
+            "A01-05-L05",
+            "A01-05-L06",
+            "A01-05-L07",
+            "A01-05-L08",
+            "A01-05-L09"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:19:00+00:00",
+          "support_log_ids": [
+            "A01-05-L05",
+            "A01-05-L06",
+            "A01-05-L07",
+            "A01-05-L08",
+            "A01-05-L09",
+            "A01-05-L10"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:21:00+00:00",
+          "support_log_ids": [
+            "A01-05-L06",
+            "A01-05-L07",
+            "A01-05-L08",
+            "A01-05-L09",
+            "A01-05-L10",
+            "A01-05-L11"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:23:00+00:00",
+          "support_log_ids": [
+            "A01-05-L07",
+            "A01-05-L08",
+            "A01-05-L09",
+            "A01-05-L10",
+            "A01-05-L11",
+            "A01-05-L12"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:25:00+00:00",
+          "support_log_ids": [
+            "A01-05-L08",
+            "A01-05-L09",
+            "A01-05-L10",
+            "A01-05-L11",
+            "A01-05-L12",
+            "A01-05-L13"
+          ],
+          "count": 6,
+          "qualified": true
+        }
+      ],
+      "b2_components": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "input_anchor_times": [
+            "2026-10-28T09:09:00+00:00",
+            "2026-10-28T09:11:00+00:00",
+            "2026-10-28T09:13:00+00:00",
+            "2026-10-28T09:15:00+00:00",
+            "2026-10-28T09:17:00+00:00",
+            "2026-10-28T09:19:00+00:00",
+            "2026-10-28T09:21:00+00:00",
+            "2026-10-28T09:23:00+00:00",
+            "2026-10-28T09:25:00+00:00"
+          ],
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02",
+            "A01-05-L03",
+            "A01-05-L04",
+            "A01-05-L05",
+            "A01-05-L06",
+            "A01-05-L07",
+            "A01-05-L08",
+            "A01-05-L09",
+            "A01-05-L10",
+            "A01-05-L11",
+            "A01-05-L12",
+            "A01-05-L13"
+          ]
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-06",
+      "b0_buckets": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:00:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "bucket_start": "2026-10-28T09:10:00+00:00",
+          "bucket_end_exclusive": "2026-10-28T09:20:00+00:00",
+          "support_log_ids": [
+            "A01-06-L06",
+            "A01-06-L07",
+            "A01-06-L08",
+            "A01-06-L09",
+            "A01-06-L10"
+          ],
+          "count": 5,
+          "qualified": true
+        }
+      ],
+      "b1_all_anchors": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:01:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01"
+          ],
+          "count": 1,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:02:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02"
+          ],
+          "count": 2,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:03:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03"
+          ],
+          "count": 3,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:04:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04"
+          ],
+          "count": 4,
+          "qualified": false
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:05:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05"
+          ],
+          "count": 5,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:10:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05",
+            "A01-06-L06"
+          ],
+          "count": 6,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:11:00+00:00",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05",
+            "A01-06-L06",
+            "A01-06-L07"
+          ],
+          "count": 7,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:12:00+00:00",
+          "support_log_ids": [
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05",
+            "A01-06-L06",
+            "A01-06-L07",
+            "A01-06-L08"
+          ],
+          "count": 7,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:13:00+00:00",
+          "support_log_ids": [
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05",
+            "A01-06-L06",
+            "A01-06-L07",
+            "A01-06-L08",
+            "A01-06-L09"
+          ],
+          "count": 7,
+          "qualified": true
+        },
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "anchor_time": "2026-10-28T09:14:00+00:00",
+          "support_log_ids": [
+            "A01-06-L04",
+            "A01-06-L05",
+            "A01-06-L06",
+            "A01-06-L07",
+            "A01-06-L08",
+            "A01-06-L09",
+            "A01-06-L10"
+          ],
+          "count": 7,
+          "qualified": true
+        }
+      ],
+      "b2_components": [
+        {
+          "group_key": [
+            "alice",
+            "192.0.2.10"
+          ],
+          "input_anchor_times": [
+            "2026-10-28T09:05:00+00:00",
+            "2026-10-28T09:10:00+00:00",
+            "2026-10-28T09:11:00+00:00",
+            "2026-10-28T09:12:00+00:00",
+            "2026-10-28T09:13:00+00:00",
+            "2026-10-28T09:14:00+00:00"
+          ],
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05",
+            "A01-06-L06",
+            "A01-06-L07",
+            "A01-06-L08",
+            "A01-06-L09",
+            "A01-06-L10"
+          ]
+        }
+      ]
+    }
+  ]
+}

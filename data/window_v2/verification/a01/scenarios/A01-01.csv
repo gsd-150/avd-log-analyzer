@@ -1,0 +1,7 @@
+row_id,log_id,timestamp,username,source_ip,status,device
+A01-01-R01,A01-01-L01,2026-10-28T09:01:00Z,alice,192.0.2.10,Failed,Windows
+A01-01-R02,A01-01-L02,2026-10-28T09:02:00Z,alice,192.0.2.10,Failed,Windows
+A01-01-R03,A01-01-L03,2026-10-28T09:03:00Z,alice,192.0.2.10,Failed,Windows
+A01-01-R06,A01-01-L06,2026-10-28T09:03:30Z,alice,192.0.2.10,Success,Windows
+A01-01-R04,A01-01-L04,2026-10-28T09:04:00Z,alice,192.0.2.10,Failed,Windows
+A01-01-R05,A01-01-L05,2026-10-28T09:05:00Z,alice,192.0.2.10,Failed,Windows

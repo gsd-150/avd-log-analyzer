@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="1120" height="500">
+<style>
+  text { font-family: 'IBM Plex Sans', 'Segoe UI', 'Microsoft YaHei UI', sans-serif; fill: #1f2328; }
+  .mono { font-family: 'IBM Plex Mono', 'Cascadia Mono', Consolas, monospace; }
+  .dim { fill: #656d76; }
+  .title { font-size: 16px; font-weight: 700; }
+  .subtitle { font-size: 12px; fill: #656d76; }
+  .panel-title { font-size: 13.5px; font-weight: 700; }
+  .axis { stroke: #656d76; stroke-width: 1.2; }
+  .grid { stroke: rgba(9,105,218,0.09); stroke-width: 1; stroke-dasharray: 3 3; }
+</style>
+<defs>
+  <pattern id="bpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(9,105,218,0.055)" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1120" height="500" fill="#ffffff"/>
+<rect width="1120" height="500" fill="url(#bpGrid)"/>
+<rect x="12" y="12" width="1096" height="476" rx="6" fill="none" stroke="#656d76" stroke-dasharray="5 4" stroke-width="1"/>
+<text x="32" y="42" class="title">Figure 1 · Frozen Test Event-Level Quality, Trade-offs &amp; Time-Shift Invariance (N = 160 trajectories, 174 gold events)</text>
+<text x="32" y="61" class="subtitle">D4 Optimal 1-to-1 Matching (IoU >= 0.50 primary + 0.70 sensitivity) · 10,000 Stratified Paired Bootstrap CIs · Normal FAR = 0.0000 for all configs</text>
+<rect x="32" y="84" width="499" height="394" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="rgba(0,0,0,0.14)"/>
+<text x="46" y="102" class="panel-title">A. Overall Event micro-F1 (IoU >= 0.50 bars, IoU >= 0.70 diamonds)</text>
+<line x1="56" y1="398.0" x2="511" y2="398.0" class="grid"/>
+<text x="48" y="402.0" text-anchor="end" font-size="11" class="mono dim">0.0</text>
+<line x1="56" y1="340.0" x2="511" y2="340.0" class="grid"/>
+<text x="48" y="344.0" text-anchor="end" font-size="11" class="mono dim">0.2</text>
+<line x1="56" y1="282.0" x2="511" y2="282.0" class="grid"/>
+<text x="48" y="286.0" text-anchor="end" font-size="11" class="mono dim">0.4</text>
+<line x1="56" y1="224.0" x2="511" y2="224.0" class="grid"/>
+<text x="48" y="228.0" text-anchor="end" font-size="11" class="mono dim">0.6</text>
+<line x1="56" y1="166.0" x2="511" y2="166.0" class="grid"/>
+<text x="48" y="170.0" text-anchor="end" font-size="11" class="mono dim">0.8</text>
+<line x1="56" y1="108.0" x2="511" y2="108.0" class="grid"/>
+<text x="48" y="112.0" text-anchor="end" font-size="11" class="mono dim">1.0</text>
+<line x1="56" y1="108" x2="56" y2="398" class="axis"/>
+<line x1="56" y1="398" x2="511" y2="398" class="axis"/>
+<rect x="97.4" y="244.9" width="62" height="153.1" rx="3" fill="#656d76" fill-opacity="0.84"/>
+<line x1="128.4" y1="228.5" x2="128.4" y2="260.2" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="121.4" y1="228.5" x2="135.4" y2="228.5" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="121.4" y1="260.2" x2="135.4" y2="260.2" stroke="#1f2328" stroke-width="1.8"/>
+<text x="128.4" y="220.5" text-anchor="middle" font-size="11.5" font-weight="700" class="mono">0.5281</text>
+<polygon points="128.4,271.9 133.9,277.4 128.4,282.9 122.9,277.4" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+<text x="137.4" y="280.9" font-size="9.5" class="mono dim">@0.416</text>
+<text x="128.4" y="416" text-anchor="middle" font-size="11" font-weight="700">B0 Fixed 10m</text>
+<text x="128.4" y="431" text-anchor="middle" font-size="9.5" class="mono dim">Dup:49 OverM:5</text>
+<rect x="200.8" y="284.7" width="62" height="113.3" rx="3" fill="#bc4c00" fill-opacity="0.84"/>
+<line x1="231.8" y1="272.4" x2="231.8" y2="294.9" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="224.8" y1="272.4" x2="238.8" y2="272.4" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="224.8" y1="294.9" x2="238.8" y2="294.9" stroke="#1f2328" stroke-width="1.8"/>
+<text x="231.8" y="264.4" text-anchor="middle" font-size="11.5" font-weight="700" class="mono">0.3907</text>
+<polygon points="231.8,284.1 237.3,289.6 231.8,295.1 226.3,289.6" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+<text x="240.8" y="293.1" font-size="9.5" class="mono dim">@0.374</text>
+<text x="231.8" y="416" text-anchor="middle" font-size="11" font-weight="700">B1 Raw Window</text>
+<text x="231.8" y="431" text-anchor="middle" font-size="9.5" class="mono dim">Dup:485 OverM:51</text>
+<rect x="304.2" y="118.4" width="62" height="279.6" rx="3" fill="#0969da" fill-opacity="0.84"/>
+<line x1="335.2" y1="114.7" x2="335.2" y2="122.1" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="328.2" y1="114.7" x2="342.2" y2="114.7" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="328.2" y1="122.1" x2="342.2" y2="122.1" stroke="#1f2328" stroke-width="1.8"/>
+<text x="335.2" y="106.7" text-anchor="middle" font-size="11.5" font-weight="700" class="mono">0.9643</text>
+<polygon points="335.2,133.6 340.7,139.1 335.2,144.6 329.7,139.1" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+<text x="344.2" y="142.6" font-size="9.5" class="mono dim">@0.893</text>
+<text x="335.2" y="416" text-anchor="middle" font-size="11" font-weight="700">B2 Conn. Comp.</text>
+<text x="335.2" y="431" text-anchor="middle" font-size="9.5" class="mono dim">Dup:0 OverM:12</text>
+<rect x="407.6" y="108.0" width="62" height="290.0" rx="3" fill="#1a7f37" fill-opacity="0.84"/>
+<line x1="438.6" y1="108.0" x2="438.6" y2="108.0" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="431.6" y1="108.0" x2="445.6" y2="108.0" stroke="#1f2328" stroke-width="1.8"/>
+<line x1="431.6" y1="108.0" x2="445.6" y2="108.0" stroke="#1f2328" stroke-width="1.8"/>
+<text x="438.6" y="100.0" text-anchor="middle" font-size="11.5" font-weight="700" class="mono">1.0000</text>
+<polygon points="438.6,122.5 444.1,128.0 438.6,133.5 433.1,128.0" fill="#ffffff" stroke="#1f2328" stroke-width="1.8"/>
+<text x="447.6" y="131.5" font-size="9.5" class="mono dim">@0.931</text>
+<text x="438.6" y="416" text-anchor="middle" font-size="11" font-weight="700">B3 Gap&lt;=180s</text>
+<text x="438.6" y="431" text-anchor="middle" font-size="9.5" class="mono dim">Dup:0 OverM:12</text>
+<rect x="62" y="443" width="443" height="28" rx="4" fill="#f6f8fa" stroke="rgba(9,105,218,0.28)"/>
+<text x="72" y="461" font-size="10.8" class="mono">Primary B2-B0: +0.4362 [+0.3786, +0.4893]  |  Raw B1-B0: -0.1373 (485 dup alerts)</text>
+<rect x="552" y="84" width="536" height="394" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="rgba(0,0,0,0.14)"/>
+<text x="566" y="102" class="panel-title">B. Critical Scenarios (F3/F5/F6 micro-F1) &amp; +3m Time-Shift Invariance</text>
+<line x1="576" y1="398.0" x2="1068" y2="398.0" class="grid"/>
+<text x="568" y="402.0" text-anchor="end" font-size="11" class="mono dim">0.0</text>
+<line x1="576" y1="340.0" x2="1068" y2="340.0" class="grid"/>
+<text x="568" y="344.0" text-anchor="end" font-size="11" class="mono dim">0.2</text>
+<line x1="576" y1="282.0" x2="1068" y2="282.0" class="grid"/>
+<text x="568" y="286.0" text-anchor="end" font-size="11" class="mono dim">0.4</text>
+<line x1="576" y1="224.0" x2="1068" y2="224.0" class="grid"/>
+<text x="568" y="228.0" text-anchor="end" font-size="11" class="mono dim">0.6</text>
+<line x1="576" y1="166.0" x2="1068" y2="166.0" class="grid"/>
+<text x="568" y="170.0" text-anchor="end" font-size="11" class="mono dim">0.8</text>
+<line x1="576" y1="108.0" x2="1068" y2="108.0" class="grid"/>
+<text x="568" y="112.0" text-anchor="end" font-size="11" class="mono dim">1.0</text>
+<line x1="576" y1="108" x2="576" y2="398" class="axis"/>
+<line x1="576" y1="398" x2="1068" y2="398" class="axis"/>
+<rect x="591.5" y="398.0" width="20" height="2.0" rx="2" fill="#656d76" fill-opacity="0.86"/>
+<text x="601.5" y="393.0" text-anchor="middle" font-size="9" class="mono">0.00</text>
+<rect x="615.5" y="156.3" width="20" height="241.7" rx="2" fill="#bc4c00" fill-opacity="0.86"/>
+<rect x="639.5" y="108.0" width="20" height="290.0" rx="2" fill="#0969da" fill-opacity="0.86"/>
+<rect x="663.5" y="108.0" width="20" height="290.0" rx="2" fill="#1a7f37" fill-opacity="0.86"/>
+<text x="637.5" y="415" text-anchor="middle" font-size="10.8" font-weight="700">F3 Cross-Bucket</text>
+<rect x="714.5" y="351.6" width="20" height="46.4" rx="2" fill="#656d76" fill-opacity="0.86"/>
+<text x="724.5" y="346.6" text-anchor="middle" font-size="9" class="mono">0.16</text>
+<rect x="738.5" y="386.5" width="20" height="11.5" rx="2" fill="#bc4c00" fill-opacity="0.86"/>
+<rect x="762.5" y="108.0" width="20" height="290.0" rx="2" fill="#0969da" fill-opacity="0.86"/>
+<rect x="786.5" y="108.0" width="20" height="290.0" rx="2" fill="#1a7f37" fill-opacity="0.86"/>
+<text x="760.5" y="415" text-anchor="middle" font-size="10.8" font-weight="700">F5 Long Activity</text>
+<rect x="837.5" y="135.8" width="20" height="262.2" rx="2" fill="#656d76" fill-opacity="0.86"/>
+<rect x="861.5" y="259.9" width="20" height="138.1" rx="2" fill="#bc4c00" fill-opacity="0.86"/>
+<rect x="885.5" y="159.2" width="20" height="238.8" rx="2" fill="#0969da" fill-opacity="0.86"/>
+<text x="895.5" y="154.2" text-anchor="middle" font-size="9" class="mono">0.82</text>
+<rect x="909.5" y="108.0" width="20" height="290.0" rx="2" fill="#1a7f37" fill-opacity="0.86"/>
+<text x="919.5" y="103.0" text-anchor="middle" font-size="9" class="mono">1.00</text>
+<text x="883.5" y="415" text-anchor="middle" font-size="10.8" font-weight="700">F6 Nearby Pair</text>
+<rect x="960.5" y="325.5" width="20" height="72.5" rx="2" fill="#656d76" fill-opacity="0.86"/>
+<text x="970.5" y="320.5" text-anchor="middle" font-size="9" class="mono">0.25</text>
+<rect x="984.5" y="108.0" width="20" height="290.0" rx="2" fill="#bc4c00" fill-opacity="0.86"/>
+<rect x="1008.5" y="108.0" width="20" height="290.0" rx="2" fill="#0969da" fill-opacity="0.86"/>
+<rect x="1032.5" y="108.0" width="20" height="290.0" rx="2" fill="#1a7f37" fill-opacity="0.86"/>
+<text x="1006.5" y="415" text-anchor="middle" font-size="10.8" font-weight="700">+3m Time Shift</text>
+<text x="1006.5" y="429" text-anchor="middle" font-size="9.5" class="mono dim">(20 Variants)</text>
+<rect x="576" y="447" width="11" height="11" rx="2" fill="#656d76"/>
+<text x="591" y="456" font-size="10.5" class="mono">B0</text>
+<rect x="634" y="447" width="11" height="11" rx="2" fill="#bc4c00"/>
+<text x="649" y="456" font-size="10.5" class="mono">B1</text>
+<rect x="692" y="447" width="11" height="11" rx="2" fill="#0969da"/>
+<text x="707" y="456" font-size="10.5" class="mono">B2</text>
+<rect x="750" y="447" width="11" height="11" rx="2" fill="#1a7f37"/>
+<text x="765" y="456" font-size="10.5" class="mono">B3</text>
+<text x="1068" y="456" text-anchor="end" font-size="10" class="dim">Note: B3 F1@0.70=0.931 (W=600s lookback spillover in F6)</text>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-11-26T14:54:03.141928+00:00",
+  "python_version": "3.14.0",
+  "sqlite3_version": "3.50.4",
+  "sql_engine_requested": "both",
+  "b1_implemented": true,
+  "v1_a01_and_trials": {
+    "total_cases": 14,
+    "mismatches": 0,
+    "samples": [],
+    "pass": true
+  },
+  "v2_property_checks": {
+    "valid_cases": 2000,
+    "dirty_cases": 500,
+    "mismatches": 0,
+    "samples": [],
+    "pass": true,
+    "hypothesis_note": "Run `pytest tests/window_v2/test_b1_acceptance.py -v` on local host for full Hypothesis 2000+500 shrinking suite."
+  },
+  "v3_sql_cross_check": {
+    "engines": {
+      "sqlite3": {
+        "available": true,
+        "total_cases": 214,
+        "mismatches": 0,
+        "samples": [],
+        "pass": true
+      },
+      "duckdb": {
+        "available": true,
+        "total_cases": 214,
+        "mismatches": 0,
+        "samples": [],
+        "pass": true,
+        "version": "2.0.1"
+      }
+    },
+    "pass": true
+  },
+  "overall_pass": true
+}

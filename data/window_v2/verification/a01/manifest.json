@@ -1,0 +1,19 @@
+{
+  "stage": "A01",
+  "material_version": 1,
+  "scenario_count": 6,
+  "row_count": 46,
+  "scope": "development_teaching_only_not_240_evaluation_trajectories",
+  "human_status": "verified",
+  "calculator": "slow_enumeration_for_teaching_not_A06_acceptance",
+  "sha256": {
+    "data/window_v2/verification/a01/scenario_specs.json": "48e2ded9a04f3dd9a32ffb0cebf64b2ff068b295e0b1f27e7b34b436cd09d935",
+    "data/window_v2/verification/a01/scenarios/A01-01.csv": "320a75c32a05d7bc651fe0905735097b23fc8f63375a58041bf521faef7dbb00",
+    "data/window_v2/verification/a01/scenarios/A01-02.csv": "a6393e5e7549fc7f559cbb92aca384340626d3de73e647e034d7a74ac0b6ad54",
+    "data/window_v2/verification/a01/scenarios/A01-03.csv": "2e47321a3de02dce2ba61712956d6026afee3509c4fb456ccb3f6a1551787f3f",
+    "data/window_v2/verification/a01/scenarios/A01-04.csv": "140eca07577745ba1f931c3fcc9b1fab4ff29ca75c6319d1beac11d46e182309",
+    "data/window_v2/verification/a01/scenarios/A01-05.csv": "15dbfa7fa8657e44a24d2cbb5217aee6c6f846d9d44967306fde8addf90778ab",
+    "data/window_v2/verification/a01/scenarios/A01-06.csv": "c29508c68a78c300b026deceafb25f89cf2eedb30d098561508347bbda0b9d19",
+    "reports/window_v2/a01_preparation/expected_windows.json": "009f0b9cbc146f5ce81a70fe35b15cef8e3c8a5a9918904bd6336fdcc55469aa"
+  }
+}

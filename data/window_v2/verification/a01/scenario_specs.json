@@ -1,0 +1,162 @@
+{
+  "status": "verified",
+  "scenarios": [
+    {
+      "scenario_id": "A01-01",
+      "title": "基本命中",
+      "split": "development_teaching_only",
+      "author": "author",
+      "review_status": "verified",
+      "reviewer": "author",
+      "reviewed_at": null,
+      "activities": [
+        {
+          "reference_event_id": "A01-01-E1",
+          "username": "alice",
+          "source_ip": "192.0.2.10",
+          "support_log_ids": [
+            "A01-01-L01",
+            "A01-01-L02",
+            "A01-01-L03",
+            "A01-01-L04",
+            "A01-01-L05"
+          ],
+          "start": "2026-10-28T09:01:00Z",
+          "end": "2026-10-28T09:05:00Z"
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-02",
+      "title": "跨固定桶",
+      "split": "development_teaching_only",
+      "author": "author",
+      "review_status": "verified",
+      "reviewer": "author",
+      "reviewed_at": null,
+      "activities": [
+        {
+          "reference_event_id": "A01-02-E1",
+          "username": "alice",
+          "source_ip": "192.0.2.10",
+          "support_log_ids": [
+            "A01-02-L01",
+            "A01-02-L02",
+            "A01-02-L03",
+            "A01-02-L04",
+            "A01-02-L05"
+          ],
+          "start": "2026-10-28T09:08:00Z",
+          "end": "2026-10-28T09:12:00Z"
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-03",
+      "title": "恰好 600 秒",
+      "split": "development_teaching_only",
+      "author": "author",
+      "review_status": "verified",
+      "reviewer": "author",
+      "reviewed_at": null,
+      "activities": [
+        {
+          "reference_event_id": "A01-03-E1",
+          "username": "alice",
+          "source_ip": "192.0.2.10",
+          "support_log_ids": [
+            "A01-03-L01",
+            "A01-03-L02",
+            "A01-03-L03",
+            "A01-03-L04",
+            "A01-03-L05"
+          ],
+          "start": "2026-10-28T09:00:00Z",
+          "end": "2026-10-28T09:10:00Z"
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-04",
+      "title": "只有 4 次失败",
+      "split": "development_teaching_only",
+      "author": "author",
+      "review_status": "verified",
+      "reviewer": "author",
+      "reviewed_at": null,
+      "activities": []
+    },
+    {
+      "scenario_id": "A01-05",
+      "title": "一个长活动",
+      "split": "development_teaching_only",
+      "author": "author",
+      "review_status": "verified",
+      "reviewer": "author",
+      "reviewed_at": null,
+      "activities": [
+        {
+          "reference_event_id": "A01-05-E1",
+          "username": "alice",
+          "source_ip": "192.0.2.10",
+          "support_log_ids": [
+            "A01-05-L01",
+            "A01-05-L02",
+            "A01-05-L03",
+            "A01-05-L04",
+            "A01-05-L05",
+            "A01-05-L06",
+            "A01-05-L07",
+            "A01-05-L08",
+            "A01-05-L09",
+            "A01-05-L10",
+            "A01-05-L11",
+            "A01-05-L12",
+            "A01-05-L13"
+          ],
+          "start": "2026-10-28T09:01:00Z",
+          "end": "2026-10-28T09:25:00Z"
+        }
+      ]
+    },
+    {
+      "scenario_id": "A01-06",
+      "title": "同身份两次邻近活动",
+      "split": "development_teaching_only",
+      "author": "author",
+      "review_status": "verified",
+      "reviewer": "author",
+      "reviewed_at": null,
+      "activities": [
+        {
+          "reference_event_id": "A01-06-E1",
+          "username": "alice",
+          "source_ip": "192.0.2.10",
+          "support_log_ids": [
+            "A01-06-L01",
+            "A01-06-L02",
+            "A01-06-L03",
+            "A01-06-L04",
+            "A01-06-L05"
+          ],
+          "start": "2026-10-28T09:01:00Z",
+          "end": "2026-10-28T09:05:00Z"
+        },
+        {
+          "reference_event_id": "A01-06-E2",
+          "username": "alice",
+          "source_ip": "192.0.2.10",
+          "support_log_ids": [
+            "A01-06-L06",
+            "A01-06-L07",
+            "A01-06-L08",
+            "A01-06-L09",
+            "A01-06-L10"
+          ],
+          "start": "2026-10-28T09:10:00Z",
+          "end": "2026-10-28T09:14:00Z"
+        }
+      ]
+    }
+  ]
+}

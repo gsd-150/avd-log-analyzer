@@ -1,0 +1,6 @@
+row_id,log_id,timestamp,username,source_ip,status,device
+DEV-F4-04-R004,DEV-F4-04-L004,2026-11-11T15:05:00+00:00,carol,192.0.2.12,Failed,Windows
+DEV-F4-04-R002,DEV-F4-04-L002,2026-11-11T15:05:00+00:00,carol,192.0.2.12,Failed,Windows
+DEV-F4-04-R005,DEV-F4-04-L005,2026-11-11T15:05:00+00:00,carol,192.0.2.12,Failed,macOS
+DEV-F4-04-R003,DEV-F4-04-L003,2026-11-11T15:05:00+00:00,carol,192.0.2.12,Failed,Windows
+DEV-F4-04-R001,DEV-F4-04-L001,2026-11-11T15:05:00+00:00,carol,192.0.2.12,Failed,Linux

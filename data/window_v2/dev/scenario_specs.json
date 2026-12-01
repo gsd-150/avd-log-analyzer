@@ -1,0 +1,2671 @@
+{
+  "split": "dev",
+  "seed": 20261101,
+  "per_family": 10,
+  "scenario_count": 80,
+  "families": [
+    {
+      "code": "F1",
+      "description": "无合格失败序列（零误报基线与阈值以下背景）"
+    },
+    {
+      "code": "F2",
+      "description": "桶内短活动（UTC 整 10 分钟桶内基本检出）"
+    },
+    {
+      "code": "F3",
+      "description": "跨桶短活动（跨越 10 分钟钟表边界）"
+    },
+    {
+      "code": "F4",
+      "description": "阈值与时间边界（4/5/6 次、599/600/601 秒、同秒多条）"
+    },
+    {
+      "code": "F5",
+      "description": "长失败活动（持续 12–45 分钟，检验重复告警与 B3 过度拆分风险）"
+    },
+    {
+      "code": "F6",
+      "description": "同身份邻近两次活动（检验 B2 桥接误合并与活动间隔边界）"
+    },
+    {
+      "code": "F7",
+      "description": "多账户 / 多 IP 混合（身份隔离与并行活动）"
+    },
+    {
+      "code": "F8",
+      "description": "成功登录与无关背景混合（背景日志与 Success 不清零验证）"
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "DEV-F1-01",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "sub_threshold_4_fails",
+      "description": "单身份 4 次短时失败 + 成功背景（低于阈值 K=5）",
+      "row_count": 6,
+      "meta": {
+        "variant": 0
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-02",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "sparse_fails_low_rate",
+      "description": "单身份 6 次失败但均隔 220s（任意 600s 窗口最多 3 次）",
+      "row_count": 6,
+      "meta": {
+        "variant": 1
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-03",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "normal_success_noise",
+      "description": "正常成功登录流 + 零星 2 次失败",
+      "row_count": 10,
+      "meta": {
+        "variant": 2
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-04",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "multi_identity_each_4",
+      "description": "三组共享账户或共享 IP 的身份各 4 次失败（跨身份不得凑数）",
+      "row_count": 12,
+      "meta": {
+        "variant": 3
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-05",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "sub_threshold_4_fails",
+      "description": "单身份 4 次短时失败 + 成功背景（低于阈值 K=5）",
+      "row_count": 6,
+      "meta": {
+        "variant": 0
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-06",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "sparse_fails_low_rate",
+      "description": "单身份 6 次失败但均隔 220s（任意 600s 窗口最多 3 次）",
+      "row_count": 6,
+      "meta": {
+        "variant": 1
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-07",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "normal_success_noise",
+      "description": "正常成功登录流 + 零星 2 次失败",
+      "row_count": 10,
+      "meta": {
+        "variant": 2
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-08",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "multi_identity_each_4",
+      "description": "三组共享账户或共享 IP 的身份各 4 次失败（跨身份不得凑数）",
+      "row_count": 12,
+      "meta": {
+        "variant": 3
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-09",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "sub_threshold_4_fails",
+      "description": "单身份 4 次短时失败 + 成功背景（低于阈值 K=5）",
+      "row_count": 6,
+      "meta": {
+        "variant": 0
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F1-10",
+      "split": "dev",
+      "family": "F1",
+      "pattern_tag": "sparse_fails_low_rate",
+      "description": "单身份 6 次失败但均隔 220s（任意 600s 窗口最多 3 次）",
+      "row_count": 6,
+      "meta": {
+        "variant": 1
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-01",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_5_fails",
+      "description": "UTC 整 10 分钟桶内 5 次连续失败（跨度 216s）",
+      "row_count": 7,
+      "meta": {
+        "n_fails": 5,
+        "span_sec": 216
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-01-E1",
+          "group_key": [
+            "carol",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F2-01-L001",
+            "DEV-F2-01-L002",
+            "DEV-F2-01-L003",
+            "DEV-F2-01-L004",
+            "DEV-F2-01-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-02",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_6_fails",
+      "description": "UTC 整 10 分钟桶内 6 次连续失败（跨度 265s）",
+      "row_count": 8,
+      "meta": {
+        "n_fails": 6,
+        "span_sec": 265
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-02-E1",
+          "group_key": [
+            "erin",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F2-02-L001",
+            "DEV-F2-02-L002",
+            "DEV-F2-02-L003",
+            "DEV-F2-02-L004",
+            "DEV-F2-02-L005",
+            "DEV-F2-02-L006"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-03",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_8_fails",
+      "description": "UTC 整 10 分钟桶内 8 次连续失败（跨度 294s）",
+      "row_count": 10,
+      "meta": {
+        "n_fails": 8,
+        "span_sec": 294
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-03-E1",
+          "group_key": [
+            "carol",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F2-03-L001",
+            "DEV-F2-03-L002",
+            "DEV-F2-03-L003",
+            "DEV-F2-03-L004",
+            "DEV-F2-03-L005",
+            "DEV-F2-03-L006",
+            "DEV-F2-03-L007",
+            "DEV-F2-03-L008"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-04",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_7_fails",
+      "description": "UTC 整 10 分钟桶内 7 次连续失败（跨度 204s）",
+      "row_count": 9,
+      "meta": {
+        "n_fails": 7,
+        "span_sec": 204
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-04-E1",
+          "group_key": [
+            "heidi",
+            "203.0.113.15"
+          ],
+          "support_log_ids": [
+            "DEV-F2-04-L001",
+            "DEV-F2-04-L002",
+            "DEV-F2-04-L003",
+            "DEV-F2-04-L004",
+            "DEV-F2-04-L005",
+            "DEV-F2-04-L006",
+            "DEV-F2-04-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-05",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_7_fails",
+      "description": "UTC 整 10 分钟桶内 7 次连续失败（跨度 270s）",
+      "row_count": 9,
+      "meta": {
+        "n_fails": 7,
+        "span_sec": 270
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-05-E1",
+          "group_key": [
+            "frank",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F2-05-L001",
+            "DEV-F2-05-L002",
+            "DEV-F2-05-L003",
+            "DEV-F2-05-L004",
+            "DEV-F2-05-L005",
+            "DEV-F2-05-L006",
+            "DEV-F2-05-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-06",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_7_fails",
+      "description": "UTC 整 10 分钟桶内 7 次连续失败（跨度 324s）",
+      "row_count": 9,
+      "meta": {
+        "n_fails": 7,
+        "span_sec": 324
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-06-E1",
+          "group_key": [
+            "grace",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F2-06-L001",
+            "DEV-F2-06-L002",
+            "DEV-F2-06-L003",
+            "DEV-F2-06-L004",
+            "DEV-F2-06-L005",
+            "DEV-F2-06-L006",
+            "DEV-F2-06-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-07",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_5_fails",
+      "description": "UTC 整 10 分钟桶内 5 次连续失败（跨度 204s）",
+      "row_count": 7,
+      "meta": {
+        "n_fails": 5,
+        "span_sec": 204
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-07-E1",
+          "group_key": [
+            "carol",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F2-07-L001",
+            "DEV-F2-07-L002",
+            "DEV-F2-07-L003",
+            "DEV-F2-07-L004",
+            "DEV-F2-07-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-08",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_8_fails",
+      "description": "UTC 整 10 分钟桶内 8 次连续失败（跨度 427s）",
+      "row_count": 10,
+      "meta": {
+        "n_fails": 8,
+        "span_sec": 427
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-08-E1",
+          "group_key": [
+            "heidi",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F2-08-L001",
+            "DEV-F2-08-L002",
+            "DEV-F2-08-L003",
+            "DEV-F2-08-L004",
+            "DEV-F2-08-L005",
+            "DEV-F2-08-L006",
+            "DEV-F2-08-L007",
+            "DEV-F2-08-L008"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-09",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_8_fails",
+      "description": "UTC 整 10 分钟桶内 8 次连续失败（跨度 371s）",
+      "row_count": 10,
+      "meta": {
+        "n_fails": 8,
+        "span_sec": 371
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-09-E1",
+          "group_key": [
+            "grace",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F2-09-L001",
+            "DEV-F2-09-L002",
+            "DEV-F2-09-L003",
+            "DEV-F2-09-L004",
+            "DEV-F2-09-L005",
+            "DEV-F2-09-L006",
+            "DEV-F2-09-L007",
+            "DEV-F2-09-L008"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F2-10",
+      "split": "dev",
+      "family": "F2",
+      "pattern_tag": "in_bucket_6_fails",
+      "description": "UTC 整 10 分钟桶内 6 次连续失败（跨度 270s）",
+      "row_count": 8,
+      "meta": {
+        "n_fails": 6,
+        "span_sec": 270
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F2-10-E1",
+          "group_key": [
+            "carol",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F2-10-L001",
+            "DEV-F2-10-L002",
+            "DEV-F2-10-L003",
+            "DEV-F2-10-L004",
+            "DEV-F2-10-L005",
+            "DEV-F2-10-L006"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-01",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_2_plus_3",
+      "description": "跨 UTC 10 分钟边界活动（前桶 2 次 + 后桶 3 次）",
+      "row_count": 6,
+      "meta": {
+        "before_bucket": 2,
+        "after_bucket": 3
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-01-E1",
+          "group_key": [
+            "grace",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F3-01-L001",
+            "DEV-F3-01-L002",
+            "DEV-F3-01-L003",
+            "DEV-F3-01-L004",
+            "DEV-F3-01-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-02",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_3_plus_2",
+      "description": "跨 UTC 10 分钟边界活动（前桶 3 次 + 后桶 2 次）",
+      "row_count": 6,
+      "meta": {
+        "before_bucket": 3,
+        "after_bucket": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-02-E1",
+          "group_key": [
+            "grace",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F3-02-L001",
+            "DEV-F3-02-L002",
+            "DEV-F3-02-L003",
+            "DEV-F3-02-L004",
+            "DEV-F3-02-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-03",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_4_plus_1",
+      "description": "跨 UTC 10 分钟边界活动（前桶 4 次 + 后桶 1 次）",
+      "row_count": 6,
+      "meta": {
+        "before_bucket": 4,
+        "after_bucket": 1
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-03-E1",
+          "group_key": [
+            "heidi",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F3-03-L001",
+            "DEV-F3-03-L002",
+            "DEV-F3-03-L003",
+            "DEV-F3-03-L004",
+            "DEV-F3-03-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-04",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_1_plus_4",
+      "description": "跨 UTC 10 分钟边界活动（前桶 1 次 + 后桶 4 次）",
+      "row_count": 6,
+      "meta": {
+        "before_bucket": 1,
+        "after_bucket": 4
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-04-E1",
+          "group_key": [
+            "alice",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F3-04-L001",
+            "DEV-F3-04-L002",
+            "DEV-F3-04-L003",
+            "DEV-F3-04-L004",
+            "DEV-F3-04-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-05",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_3_plus_3",
+      "description": "跨 UTC 10 分钟边界活动（前桶 3 次 + 后桶 3 次）",
+      "row_count": 7,
+      "meta": {
+        "before_bucket": 3,
+        "after_bucket": 3
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-05-E1",
+          "group_key": [
+            "frank",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F3-05-L001",
+            "DEV-F3-05-L002",
+            "DEV-F3-05-L003",
+            "DEV-F3-05-L004",
+            "DEV-F3-05-L005",
+            "DEV-F3-05-L006"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-06",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_2_plus_4",
+      "description": "跨 UTC 10 分钟边界活动（前桶 2 次 + 后桶 4 次）",
+      "row_count": 7,
+      "meta": {
+        "before_bucket": 2,
+        "after_bucket": 4
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-06-E1",
+          "group_key": [
+            "carol",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F3-06-L001",
+            "DEV-F3-06-L002",
+            "DEV-F3-06-L003",
+            "DEV-F3-06-L004",
+            "DEV-F3-06-L005",
+            "DEV-F3-06-L006"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-07",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_4_plus_2",
+      "description": "跨 UTC 10 分钟边界活动（前桶 4 次 + 后桶 2 次）",
+      "row_count": 7,
+      "meta": {
+        "before_bucket": 4,
+        "after_bucket": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-07-E1",
+          "group_key": [
+            "alice",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F3-07-L001",
+            "DEV-F3-07-L002",
+            "DEV-F3-07-L003",
+            "DEV-F3-07-L004",
+            "DEV-F3-07-L005",
+            "DEV-F3-07-L006"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-08",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_2_plus_3",
+      "description": "跨 UTC 10 分钟边界活动（前桶 2 次 + 后桶 3 次）",
+      "row_count": 6,
+      "meta": {
+        "before_bucket": 2,
+        "after_bucket": 3
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-08-E1",
+          "group_key": [
+            "heidi",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F3-08-L001",
+            "DEV-F3-08-L002",
+            "DEV-F3-08-L003",
+            "DEV-F3-08-L004",
+            "DEV-F3-08-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-09",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_3_plus_2",
+      "description": "跨 UTC 10 分钟边界活动（前桶 3 次 + 后桶 2 次）",
+      "row_count": 6,
+      "meta": {
+        "before_bucket": 3,
+        "after_bucket": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-09-E1",
+          "group_key": [
+            "heidi",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F3-09-L001",
+            "DEV-F3-09-L002",
+            "DEV-F3-09-L003",
+            "DEV-F3-09-L004",
+            "DEV-F3-09-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F3-10",
+      "split": "dev",
+      "family": "F3",
+      "pattern_tag": "cross_bucket_4_plus_1",
+      "description": "跨 UTC 10 分钟边界活动（前桶 4 次 + 后桶 1 次）",
+      "row_count": 6,
+      "meta": {
+        "before_bucket": 4,
+        "after_bucket": 1
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F3-10-E1",
+          "group_key": [
+            "frank",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F3-10-L001",
+            "DEV-F3-10-L002",
+            "DEV-F3-10-L003",
+            "DEV-F3-10-L004",
+            "DEV-F3-10-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-01",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "exact_600s_5_fails",
+      "description": "正例边界：5 次失败首尾恰好相距 600s（闭区间应命中）",
+      "row_count": 5,
+      "meta": {
+        "mode": 0
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F4-01-E1",
+          "group_key": [
+            "frank",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F4-01-L001",
+            "DEV-F4-01-L002",
+            "DEV-F4-01-L003",
+            "DEV-F4-01-L004",
+            "DEV-F4-01-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-02",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "exact_601s_negative",
+      "description": "负例边界：5 次失败首尾相距 601s（任意 600s 窗口最多 4 次）",
+      "row_count": 5,
+      "meta": {
+        "mode": 1
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-03",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "exact_599s_5_fails",
+      "description": "正例边界：5 次失败跨度 599s（跨越 10 分钟桶）",
+      "row_count": 5,
+      "meta": {
+        "mode": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F4-03-E1",
+          "group_key": [
+            "carol",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F4-03-L001",
+            "DEV-F4-03-L002",
+            "DEV-F4-03-L003",
+            "DEV-F4-03-L004",
+            "DEV-F4-03-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-04",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "same_second_5_burst",
+      "description": "正例边界：同一秒 5 条不同 log_id 失败（同秒成组仅 1 信号）",
+      "row_count": 5,
+      "meta": {
+        "mode": 3
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F4-04-E1",
+          "group_key": [
+            "carol",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F4-04-L001",
+            "DEV-F4-04-L002",
+            "DEV-F4-04-L003",
+            "DEV-F4-04-L004",
+            "DEV-F4-04-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-05",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "four_fails_identity_isolation",
+      "description": "负例边界：4 次失败 + 异 IP + 异用户 + Success",
+      "row_count": 7,
+      "meta": {
+        "mode": 4
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-06",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "exact_600s_5_fails",
+      "description": "正例边界：5 次失败首尾恰好相距 600s（闭区间应命中）",
+      "row_count": 5,
+      "meta": {
+        "mode": 5
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F4-06-E1",
+          "group_key": [
+            "carol",
+            "203.0.113.15"
+          ],
+          "support_log_ids": [
+            "DEV-F4-06-L001",
+            "DEV-F4-06-L002",
+            "DEV-F4-06-L003",
+            "DEV-F4-06-L004",
+            "DEV-F4-06-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-07",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "same_second_ends_600s_6_fails",
+      "description": "正例边界：0s 与 600s 两端各同秒 3 条（共 6 条）",
+      "row_count": 6,
+      "meta": {
+        "mode": 6
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F4-07-E1",
+          "group_key": [
+            "dave",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F4-07-L001",
+            "DEV-F4-07-L002",
+            "DEV-F4-07-L003",
+            "DEV-F4-07-L004",
+            "DEV-F4-07-L005",
+            "DEV-F4-07-L006"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-08",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "exact_599s_5_fails",
+      "description": "正例边界：5 次失败跨度 599s（跨越 10 分钟桶）",
+      "row_count": 5,
+      "meta": {
+        "mode": 7
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F4-08-E1",
+          "group_key": [
+            "dave",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F4-08-L001",
+            "DEV-F4-08-L002",
+            "DEV-F4-08-L003",
+            "DEV-F4-08-L004",
+            "DEV-F4-08-L005"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-09",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "tight_4_fails_negative",
+      "description": "负例边界：60s 内紧密 4 次失败（未达 K=5）",
+      "row_count": 4,
+      "meta": {
+        "mode": 8
+      },
+      "reference_events": [],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F4-10",
+      "split": "dev",
+      "family": "F4",
+      "pattern_tag": "cross_bucket_6_fails_tie",
+      "description": "正例边界：跨桶 6 次失败含 09:10:00 同秒 2 条",
+      "row_count": 6,
+      "meta": {
+        "mode": 9
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F4-10-E1",
+          "group_key": [
+            "grace",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F4-10-L001",
+            "DEV-F4-10-L002",
+            "DEV-F4-10-L003",
+            "DEV-F4-10-L004",
+            "DEV-F4-10-L005",
+            "DEV-F4-10-L006"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-01",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_14m",
+      "description": "单身份持续长活动（11 次失败，约 14 分钟，内部间隔 ≤130s）",
+      "row_count": 13,
+      "meta": {
+        "n_fails": 11,
+        "target_minutes": 14,
+        "approx_span_sec": 785
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-01-E1",
+          "group_key": [
+            "dave",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F5-01-L001",
+            "DEV-F5-01-L002",
+            "DEV-F5-01-L003",
+            "DEV-F5-01-L004",
+            "DEV-F5-01-L005",
+            "DEV-F5-01-L006",
+            "DEV-F5-01-L007",
+            "DEV-F5-01-L008",
+            "DEV-F5-01-L009",
+            "DEV-F5-01-L010",
+            "DEV-F5-01-L011"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-02",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_17m",
+      "description": "单身份持续长活动（13 次失败，约 17 分钟，内部间隔 ≤130s）",
+      "row_count": 15,
+      "meta": {
+        "n_fails": 13,
+        "target_minutes": 17,
+        "approx_span_sec": 1005
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-02-E1",
+          "group_key": [
+            "erin",
+            "203.0.113.15"
+          ],
+          "support_log_ids": [
+            "DEV-F5-02-L001",
+            "DEV-F5-02-L002",
+            "DEV-F5-02-L003",
+            "DEV-F5-02-L004",
+            "DEV-F5-02-L005",
+            "DEV-F5-02-L006",
+            "DEV-F5-02-L007",
+            "DEV-F5-02-L008",
+            "DEV-F5-02-L009",
+            "DEV-F5-02-L010",
+            "DEV-F5-02-L011",
+            "DEV-F5-02-L012",
+            "DEV-F5-02-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-03",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_20m",
+      "description": "单身份持续长活动（15 次失败，约 20 分钟，内部间隔 ≤130s）",
+      "row_count": 17,
+      "meta": {
+        "n_fails": 15,
+        "target_minutes": 20,
+        "approx_span_sec": 1184
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-03-E1",
+          "group_key": [
+            "grace",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F5-03-L001",
+            "DEV-F5-03-L002",
+            "DEV-F5-03-L003",
+            "DEV-F5-03-L004",
+            "DEV-F5-03-L005",
+            "DEV-F5-03-L006",
+            "DEV-F5-03-L007",
+            "DEV-F5-03-L008",
+            "DEV-F5-03-L009",
+            "DEV-F5-03-L010",
+            "DEV-F5-03-L011",
+            "DEV-F5-03-L012",
+            "DEV-F5-03-L013",
+            "DEV-F5-03-L014",
+            "DEV-F5-03-L015"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-04",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_23m",
+      "description": "单身份持续长活动（15 次失败，约 23 分钟，内部间隔 ≤130s）",
+      "row_count": 17,
+      "meta": {
+        "n_fails": 15,
+        "target_minutes": 23,
+        "approx_span_sec": 1333
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-04-E1",
+          "group_key": [
+            "erin",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F5-04-L001",
+            "DEV-F5-04-L002",
+            "DEV-F5-04-L003",
+            "DEV-F5-04-L004",
+            "DEV-F5-04-L005",
+            "DEV-F5-04-L006",
+            "DEV-F5-04-L007",
+            "DEV-F5-04-L008",
+            "DEV-F5-04-L009",
+            "DEV-F5-04-L010",
+            "DEV-F5-04-L011",
+            "DEV-F5-04-L012",
+            "DEV-F5-04-L013",
+            "DEV-F5-04-L014",
+            "DEV-F5-04-L015"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-05",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_26m",
+      "description": "单身份持续长活动（16 次失败，约 26 分钟，内部间隔 ≤130s）",
+      "row_count": 18,
+      "meta": {
+        "n_fails": 16,
+        "target_minutes": 26,
+        "approx_span_sec": 1559
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-05-E1",
+          "group_key": [
+            "grace",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F5-05-L001",
+            "DEV-F5-05-L002",
+            "DEV-F5-05-L003",
+            "DEV-F5-05-L004",
+            "DEV-F5-05-L005",
+            "DEV-F5-05-L006",
+            "DEV-F5-05-L007",
+            "DEV-F5-05-L008",
+            "DEV-F5-05-L009",
+            "DEV-F5-05-L010",
+            "DEV-F5-05-L011",
+            "DEV-F5-05-L012",
+            "DEV-F5-05-L013",
+            "DEV-F5-05-L014",
+            "DEV-F5-05-L015",
+            "DEV-F5-05-L016"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-06",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_29m",
+      "description": "单身份持续长活动（17 次失败，约 29 分钟，内部间隔 ≤130s）",
+      "row_count": 19,
+      "meta": {
+        "n_fails": 17,
+        "target_minutes": 29,
+        "approx_span_sec": 1739
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-06-E1",
+          "group_key": [
+            "heidi",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F5-06-L001",
+            "DEV-F5-06-L002",
+            "DEV-F5-06-L003",
+            "DEV-F5-06-L004",
+            "DEV-F5-06-L005",
+            "DEV-F5-06-L006",
+            "DEV-F5-06-L007",
+            "DEV-F5-06-L008",
+            "DEV-F5-06-L009",
+            "DEV-F5-06-L010",
+            "DEV-F5-06-L011",
+            "DEV-F5-06-L012",
+            "DEV-F5-06-L013",
+            "DEV-F5-06-L014",
+            "DEV-F5-06-L015",
+            "DEV-F5-06-L016",
+            "DEV-F5-06-L017"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-07",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_32m",
+      "description": "单身份持续长活动（24 次失败，约 32 分钟，内部间隔 ≤130s）",
+      "row_count": 26,
+      "meta": {
+        "n_fails": 24,
+        "target_minutes": 32,
+        "approx_span_sec": 1870
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-07-E1",
+          "group_key": [
+            "heidi",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F5-07-L001",
+            "DEV-F5-07-L002",
+            "DEV-F5-07-L003",
+            "DEV-F5-07-L004",
+            "DEV-F5-07-L005",
+            "DEV-F5-07-L006",
+            "DEV-F5-07-L007",
+            "DEV-F5-07-L008",
+            "DEV-F5-07-L009",
+            "DEV-F5-07-L010",
+            "DEV-F5-07-L011",
+            "DEV-F5-07-L012",
+            "DEV-F5-07-L013",
+            "DEV-F5-07-L014",
+            "DEV-F5-07-L015",
+            "DEV-F5-07-L016",
+            "DEV-F5-07-L017",
+            "DEV-F5-07-L018",
+            "DEV-F5-07-L019",
+            "DEV-F5-07-L020",
+            "DEV-F5-07-L021",
+            "DEV-F5-07-L022",
+            "DEV-F5-07-L023",
+            "DEV-F5-07-L024"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-08",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_35m",
+      "description": "单身份持续长活动（26 次失败，约 35 分钟，内部间隔 ≤130s）",
+      "row_count": 28,
+      "meta": {
+        "n_fails": 26,
+        "target_minutes": 35,
+        "approx_span_sec": 2069
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-08-E1",
+          "group_key": [
+            "grace",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F5-08-L001",
+            "DEV-F5-08-L002",
+            "DEV-F5-08-L003",
+            "DEV-F5-08-L004",
+            "DEV-F5-08-L005",
+            "DEV-F5-08-L006",
+            "DEV-F5-08-L007",
+            "DEV-F5-08-L008",
+            "DEV-F5-08-L009",
+            "DEV-F5-08-L010",
+            "DEV-F5-08-L011",
+            "DEV-F5-08-L012",
+            "DEV-F5-08-L013",
+            "DEV-F5-08-L014",
+            "DEV-F5-08-L015",
+            "DEV-F5-08-L016",
+            "DEV-F5-08-L017",
+            "DEV-F5-08-L018",
+            "DEV-F5-08-L019",
+            "DEV-F5-08-L020",
+            "DEV-F5-08-L021",
+            "DEV-F5-08-L022",
+            "DEV-F5-08-L023",
+            "DEV-F5-08-L024",
+            "DEV-F5-08-L025",
+            "DEV-F5-08-L026"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-09",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_38m",
+      "description": "单身份持续长活动（21 次失败，约 38 分钟，内部间隔 ≤130s）",
+      "row_count": 23,
+      "meta": {
+        "n_fails": 21,
+        "target_minutes": 38,
+        "approx_span_sec": 2211
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-09-E1",
+          "group_key": [
+            "erin",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F5-09-L001",
+            "DEV-F5-09-L002",
+            "DEV-F5-09-L003",
+            "DEV-F5-09-L004",
+            "DEV-F5-09-L005",
+            "DEV-F5-09-L006",
+            "DEV-F5-09-L007",
+            "DEV-F5-09-L008",
+            "DEV-F5-09-L009",
+            "DEV-F5-09-L010",
+            "DEV-F5-09-L011",
+            "DEV-F5-09-L012",
+            "DEV-F5-09-L013",
+            "DEV-F5-09-L014",
+            "DEV-F5-09-L015",
+            "DEV-F5-09-L016",
+            "DEV-F5-09-L017",
+            "DEV-F5-09-L018",
+            "DEV-F5-09-L019",
+            "DEV-F5-09-L020",
+            "DEV-F5-09-L021"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F5-10",
+      "split": "dev",
+      "family": "F5",
+      "pattern_tag": "long_activity_41m",
+      "description": "单身份持续长活动（23 次失败，约 41 分钟，内部间隔 ≤130s）",
+      "row_count": 25,
+      "meta": {
+        "n_fails": 23,
+        "target_minutes": 41,
+        "approx_span_sec": 2414
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F5-10-E1",
+          "group_key": [
+            "heidi",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F5-10-L001",
+            "DEV-F5-10-L002",
+            "DEV-F5-10-L003",
+            "DEV-F5-10-L004",
+            "DEV-F5-10-L005",
+            "DEV-F5-10-L006",
+            "DEV-F5-10-L007",
+            "DEV-F5-10-L008",
+            "DEV-F5-10-L009",
+            "DEV-F5-10-L010",
+            "DEV-F5-10-L011",
+            "DEV-F5-10-L012",
+            "DEV-F5-10-L013",
+            "DEV-F5-10-L014",
+            "DEV-F5-10-L015",
+            "DEV-F5-10-L016",
+            "DEV-F5-10-L017",
+            "DEV-F5-10-L018",
+            "DEV-F5-10-L019",
+            "DEV-F5-10-L020",
+            "DEV-F5-10-L021",
+            "DEV-F5-10-L022",
+            "DEV-F5-10-L023"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-01",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_210s_bridge",
+      "description": "同身份两段独立活动（E1=6条，静默间隔 210s，E2=7条；<600s 易触发 B2 桥接）",
+      "row_count": 13,
+      "meta": {
+        "gap_sec": 210,
+        "n1": 6,
+        "n2": 7,
+        "gap_under_600": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-01-E1",
+          "group_key": [
+            "grace",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F6-01-L001",
+            "DEV-F6-01-L002",
+            "DEV-F6-01-L003",
+            "DEV-F6-01-L004",
+            "DEV-F6-01-L005",
+            "DEV-F6-01-L006"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-01-E2",
+          "group_key": [
+            "grace",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F6-01-L007",
+            "DEV-F6-01-L008",
+            "DEV-F6-01-L009",
+            "DEV-F6-01-L010",
+            "DEV-F6-01-L011",
+            "DEV-F6-01-L012",
+            "DEV-F6-01-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-02",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_270s_bridge",
+      "description": "同身份两段独立活动（E1=7条，静默间隔 270s，E2=7条；<600s 易触发 B2 桥接）",
+      "row_count": 14,
+      "meta": {
+        "gap_sec": 270,
+        "n1": 7,
+        "n2": 7,
+        "gap_under_600": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-02-E1",
+          "group_key": [
+            "heidi",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-02-L001",
+            "DEV-F6-02-L002",
+            "DEV-F6-02-L003",
+            "DEV-F6-02-L004",
+            "DEV-F6-02-L005",
+            "DEV-F6-02-L006",
+            "DEV-F6-02-L007"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-02-E2",
+          "group_key": [
+            "heidi",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-02-L008",
+            "DEV-F6-02-L009",
+            "DEV-F6-02-L010",
+            "DEV-F6-02-L011",
+            "DEV-F6-02-L012",
+            "DEV-F6-02-L013",
+            "DEV-F6-02-L014"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-03",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_300s_bridge",
+      "description": "同身份两段独立活动（E1=6条，静默间隔 300s，E2=6条；<600s 易触发 B2 桥接）",
+      "row_count": 12,
+      "meta": {
+        "gap_sec": 300,
+        "n1": 6,
+        "n2": 6,
+        "gap_under_600": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-03-E1",
+          "group_key": [
+            "dave",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F6-03-L001",
+            "DEV-F6-03-L002",
+            "DEV-F6-03-L003",
+            "DEV-F6-03-L004",
+            "DEV-F6-03-L005",
+            "DEV-F6-03-L006"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-03-E2",
+          "group_key": [
+            "dave",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F6-03-L007",
+            "DEV-F6-03-L008",
+            "DEV-F6-03-L009",
+            "DEV-F6-03-L010",
+            "DEV-F6-03-L011",
+            "DEV-F6-03-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-04",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_360s_bridge",
+      "description": "同身份两段独立活动（E1=5条，静默间隔 360s，E2=7条；<600s 易触发 B2 桥接）",
+      "row_count": 12,
+      "meta": {
+        "gap_sec": 360,
+        "n1": 5,
+        "n2": 7,
+        "gap_under_600": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-04-E1",
+          "group_key": [
+            "grace",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F6-04-L001",
+            "DEV-F6-04-L002",
+            "DEV-F6-04-L003",
+            "DEV-F6-04-L004",
+            "DEV-F6-04-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-04-E2",
+          "group_key": [
+            "grace",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F6-04-L006",
+            "DEV-F6-04-L007",
+            "DEV-F6-04-L008",
+            "DEV-F6-04-L009",
+            "DEV-F6-04-L010",
+            "DEV-F6-04-L011",
+            "DEV-F6-04-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-05",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_420s_bridge",
+      "description": "同身份两段独立活动（E1=5条，静默间隔 420s，E2=7条；<600s 易触发 B2 桥接）",
+      "row_count": 12,
+      "meta": {
+        "gap_sec": 420,
+        "n1": 5,
+        "n2": 7,
+        "gap_under_600": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-05-E1",
+          "group_key": [
+            "frank",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-05-L001",
+            "DEV-F6-05-L002",
+            "DEV-F6-05-L003",
+            "DEV-F6-05-L004",
+            "DEV-F6-05-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-05-E2",
+          "group_key": [
+            "frank",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-05-L006",
+            "DEV-F6-05-L007",
+            "DEV-F6-05-L008",
+            "DEV-F6-05-L009",
+            "DEV-F6-05-L010",
+            "DEV-F6-05-L011",
+            "DEV-F6-05-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-06",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_480s_bridge",
+      "description": "同身份两段独立活动（E1=7条，静默间隔 480s，E2=5条；<600s 易触发 B2 桥接）",
+      "row_count": 12,
+      "meta": {
+        "gap_sec": 480,
+        "n1": 7,
+        "n2": 5,
+        "gap_under_600": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-06-E1",
+          "group_key": [
+            "dave",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-06-L001",
+            "DEV-F6-06-L002",
+            "DEV-F6-06-L003",
+            "DEV-F6-06-L004",
+            "DEV-F6-06-L005",
+            "DEV-F6-06-L006",
+            "DEV-F6-06-L007"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-06-E2",
+          "group_key": [
+            "dave",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-06-L008",
+            "DEV-F6-06-L009",
+            "DEV-F6-06-L010",
+            "DEV-F6-06-L011",
+            "DEV-F6-06-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-07",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_540s_bridge",
+      "description": "同身份两段独立活动（E1=5条，静默间隔 540s，E2=5条；<600s 易触发 B2 桥接）",
+      "row_count": 10,
+      "meta": {
+        "gap_sec": 540,
+        "n1": 5,
+        "n2": 5,
+        "gap_under_600": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-07-E1",
+          "group_key": [
+            "alice",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-07-L001",
+            "DEV-F6-07-L002",
+            "DEV-F6-07-L003",
+            "DEV-F6-07-L004",
+            "DEV-F6-07-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-07-E2",
+          "group_key": [
+            "alice",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F6-07-L006",
+            "DEV-F6-07-L007",
+            "DEV-F6-07-L008",
+            "DEV-F6-07-L009",
+            "DEV-F6-07-L010"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-08",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_630s_separated",
+      "description": "同身份两段独立活动（E1=6条，静默间隔 630s，E2=6条；>600s 应自然分离）",
+      "row_count": 12,
+      "meta": {
+        "gap_sec": 630,
+        "n1": 6,
+        "n2": 6,
+        "gap_under_600": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-08-E1",
+          "group_key": [
+            "erin",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F6-08-L001",
+            "DEV-F6-08-L002",
+            "DEV-F6-08-L003",
+            "DEV-F6-08-L004",
+            "DEV-F6-08-L005",
+            "DEV-F6-08-L006"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-08-E2",
+          "group_key": [
+            "erin",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F6-08-L007",
+            "DEV-F6-08-L008",
+            "DEV-F6-08-L009",
+            "DEV-F6-08-L010",
+            "DEV-F6-08-L011",
+            "DEV-F6-08-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-09",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_720s_separated",
+      "description": "同身份两段独立活动（E1=6条，静默间隔 720s，E2=7条；>600s 应自然分离）",
+      "row_count": 13,
+      "meta": {
+        "gap_sec": 720,
+        "n1": 6,
+        "n2": 7,
+        "gap_under_600": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-09-E1",
+          "group_key": [
+            "carol",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F6-09-L001",
+            "DEV-F6-09-L002",
+            "DEV-F6-09-L003",
+            "DEV-F6-09-L004",
+            "DEV-F6-09-L005",
+            "DEV-F6-09-L006"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-09-E2",
+          "group_key": [
+            "carol",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F6-09-L007",
+            "DEV-F6-09-L008",
+            "DEV-F6-09-L009",
+            "DEV-F6-09-L010",
+            "DEV-F6-09-L011",
+            "DEV-F6-09-L012",
+            "DEV-F6-09-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F6-10",
+      "split": "dev",
+      "family": "F6",
+      "pattern_tag": "two_nearby_gap_840s_separated",
+      "description": "同身份两段独立活动（E1=6条，静默间隔 840s，E2=6条；>600s 应自然分离）",
+      "row_count": 12,
+      "meta": {
+        "gap_sec": 840,
+        "n1": 6,
+        "n2": 6,
+        "gap_under_600": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F6-10-E1",
+          "group_key": [
+            "frank",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F6-10-L001",
+            "DEV-F6-10-L002",
+            "DEV-F6-10-L003",
+            "DEV-F6-10-L004",
+            "DEV-F6-10-L005",
+            "DEV-F6-10-L006"
+          ]
+        },
+        {
+          "event_id": "DEV-F6-10-E2",
+          "group_key": [
+            "frank",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F6-10-L007",
+            "DEV-F6-10-L008",
+            "DEV-F6-10-L009",
+            "DEV-F6-10-L010",
+            "DEV-F6-10-L011",
+            "DEV-F6-10-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-01",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 18,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-01-E1",
+          "group_key": [
+            "carol",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F7-01-L001",
+            "DEV-F7-01-L002",
+            "DEV-F7-01-L003",
+            "DEV-F7-01-L004",
+            "DEV-F7-01-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-01-E2",
+          "group_key": [
+            "grace",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F7-01-L006",
+            "DEV-F7-01-L007",
+            "DEV-F7-01-L008",
+            "DEV-F7-01-L009",
+            "DEV-F7-01-L010",
+            "DEV-F7-01-L011"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-02",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 19,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-02-E1",
+          "group_key": [
+            "erin",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F7-02-L001",
+            "DEV-F7-02-L002",
+            "DEV-F7-02-L003",
+            "DEV-F7-02-L004",
+            "DEV-F7-02-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-02-E2",
+          "group_key": [
+            "carol",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F7-02-L006",
+            "DEV-F7-02-L007",
+            "DEV-F7-02-L008",
+            "DEV-F7-02-L009",
+            "DEV-F7-02-L010",
+            "DEV-F7-02-L011",
+            "DEV-F7-02-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-03",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 20,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-03-E1",
+          "group_key": [
+            "bob",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F7-03-L001",
+            "DEV-F7-03-L002",
+            "DEV-F7-03-L003",
+            "DEV-F7-03-L004",
+            "DEV-F7-03-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-03-E2",
+          "group_key": [
+            "frank",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F7-03-L006",
+            "DEV-F7-03-L007",
+            "DEV-F7-03-L008",
+            "DEV-F7-03-L009",
+            "DEV-F7-03-L010",
+            "DEV-F7-03-L011",
+            "DEV-F7-03-L012",
+            "DEV-F7-03-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-04",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 21,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-04-E1",
+          "group_key": [
+            "frank",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F7-04-L001",
+            "DEV-F7-04-L002",
+            "DEV-F7-04-L003",
+            "DEV-F7-04-L004",
+            "DEV-F7-04-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-04-E2",
+          "group_key": [
+            "bob",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F7-04-L006",
+            "DEV-F7-04-L007",
+            "DEV-F7-04-L008",
+            "DEV-F7-04-L009",
+            "DEV-F7-04-L010",
+            "DEV-F7-04-L011",
+            "DEV-F7-04-L012",
+            "DEV-F7-04-L013",
+            "DEV-F7-04-L014"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-05",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 18,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-05-E1",
+          "group_key": [
+            "dave",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F7-05-L001",
+            "DEV-F7-05-L002",
+            "DEV-F7-05-L003",
+            "DEV-F7-05-L004",
+            "DEV-F7-05-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-05-E2",
+          "group_key": [
+            "erin",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F7-05-L006",
+            "DEV-F7-05-L007",
+            "DEV-F7-05-L008",
+            "DEV-F7-05-L009",
+            "DEV-F7-05-L010",
+            "DEV-F7-05-L011"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-06",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 19,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-06-E1",
+          "group_key": [
+            "alice",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F7-06-L001",
+            "DEV-F7-06-L002",
+            "DEV-F7-06-L003",
+            "DEV-F7-06-L004",
+            "DEV-F7-06-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-06-E2",
+          "group_key": [
+            "bob",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F7-06-L006",
+            "DEV-F7-06-L007",
+            "DEV-F7-06-L008",
+            "DEV-F7-06-L009",
+            "DEV-F7-06-L010",
+            "DEV-F7-06-L011",
+            "DEV-F7-06-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-07",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 20,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-07-E1",
+          "group_key": [
+            "heidi",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F7-07-L001",
+            "DEV-F7-07-L002",
+            "DEV-F7-07-L003",
+            "DEV-F7-07-L004",
+            "DEV-F7-07-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-07-E2",
+          "group_key": [
+            "erin",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F7-07-L006",
+            "DEV-F7-07-L007",
+            "DEV-F7-07-L008",
+            "DEV-F7-07-L009",
+            "DEV-F7-07-L010",
+            "DEV-F7-07-L011",
+            "DEV-F7-07-L012",
+            "DEV-F7-07-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-08",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 21,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-08-E1",
+          "group_key": [
+            "erin",
+            "203.0.113.15"
+          ],
+          "support_log_ids": [
+            "DEV-F7-08-L001",
+            "DEV-F7-08-L002",
+            "DEV-F7-08-L003",
+            "DEV-F7-08-L004",
+            "DEV-F7-08-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-08-E2",
+          "group_key": [
+            "dave",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F7-08-L006",
+            "DEV-F7-08-L007",
+            "DEV-F7-08-L008",
+            "DEV-F7-08-L009",
+            "DEV-F7-08-L010",
+            "DEV-F7-08-L011",
+            "DEV-F7-08-L012",
+            "DEV-F7-08-L013",
+            "DEV-F7-08-L014"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-09",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 18,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-09-E1",
+          "group_key": [
+            "frank",
+            "203.0.113.42"
+          ],
+          "support_log_ids": [
+            "DEV-F7-09-L001",
+            "DEV-F7-09-L002",
+            "DEV-F7-09-L003",
+            "DEV-F7-09-L004",
+            "DEV-F7-09-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-09-E2",
+          "group_key": [
+            "dave",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F7-09-L006",
+            "DEV-F7-09-L007",
+            "DEV-F7-09-L008",
+            "DEV-F7-09-L009",
+            "DEV-F7-09-L010",
+            "DEV-F7-09-L011"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F7-10",
+      "split": "dev",
+      "family": "F7",
+      "pattern_tag": "multi_identity_2active_2decoy",
+      "description": "并行 2 个合格身份 + 2 个交叉共享用户/IP 的阈值下干扰组（4/3 次）",
+      "row_count": 19,
+      "meta": {
+        "active_groups": 2,
+        "decoy_groups": 2
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F7-10-E1",
+          "group_key": [
+            "frank",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F7-10-L001",
+            "DEV-F7-10-L002",
+            "DEV-F7-10-L003",
+            "DEV-F7-10-L004",
+            "DEV-F7-10-L005"
+          ]
+        },
+        {
+          "event_id": "DEV-F7-10-E2",
+          "group_key": [
+            "bob",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F7-10-L006",
+            "DEV-F7-10-L007",
+            "DEV-F7-10-L008",
+            "DEV-F7-10-L009",
+            "DEV-F7-10-L010",
+            "DEV-F7-10-L011",
+            "DEV-F7-10-L012"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-01",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_cross",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（5 次失败）",
+      "row_count": 16,
+      "meta": {
+        "n_fails": 5,
+        "cross_bucket": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-01-E1",
+          "group_key": [
+            "erin",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F8-01-L001",
+            "DEV-F8-01-L002",
+            "DEV-F8-01-L004",
+            "DEV-F8-01-L005",
+            "DEV-F8-01-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-02",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_inbucket",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（5 次失败）",
+      "row_count": 16,
+      "meta": {
+        "n_fails": 5,
+        "cross_bucket": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-02-E1",
+          "group_key": [
+            "alice",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F8-02-L001",
+            "DEV-F8-02-L002",
+            "DEV-F8-02-L004",
+            "DEV-F8-02-L005",
+            "DEV-F8-02-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-03",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_cross",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（8 次失败）",
+      "row_count": 21,
+      "meta": {
+        "n_fails": 8,
+        "cross_bucket": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-03-E1",
+          "group_key": [
+            "erin",
+            "192.0.2.11"
+          ],
+          "support_log_ids": [
+            "DEV-F8-03-L001",
+            "DEV-F8-03-L002",
+            "DEV-F8-03-L004",
+            "DEV-F8-03-L005",
+            "DEV-F8-03-L007",
+            "DEV-F8-03-L008",
+            "DEV-F8-03-L010",
+            "DEV-F8-03-L011"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-04",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_inbucket",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（5 次失败）",
+      "row_count": 16,
+      "meta": {
+        "n_fails": 5,
+        "cross_bucket": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-04-E1",
+          "group_key": [
+            "grace",
+            "192.0.2.12"
+          ],
+          "support_log_ids": [
+            "DEV-F8-04-L001",
+            "DEV-F8-04-L002",
+            "DEV-F8-04-L004",
+            "DEV-F8-04-L005",
+            "DEV-F8-04-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-05",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_cross",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（5 次失败）",
+      "row_count": 16,
+      "meta": {
+        "n_fails": 5,
+        "cross_bucket": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-05-E1",
+          "group_key": [
+            "bob",
+            "198.51.100.10"
+          ],
+          "support_log_ids": [
+            "DEV-F8-05-L001",
+            "DEV-F8-05-L002",
+            "DEV-F8-05-L004",
+            "DEV-F8-05-L005",
+            "DEV-F8-05-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-06",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_inbucket",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（9 次失败）",
+      "row_count": 22,
+      "meta": {
+        "n_fails": 9,
+        "cross_bucket": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-06-E1",
+          "group_key": [
+            "erin",
+            "192.0.2.10"
+          ],
+          "support_log_ids": [
+            "DEV-F8-06-L001",
+            "DEV-F8-06-L002",
+            "DEV-F8-06-L004",
+            "DEV-F8-06-L005",
+            "DEV-F8-06-L007",
+            "DEV-F8-06-L008",
+            "DEV-F8-06-L010",
+            "DEV-F8-06-L011",
+            "DEV-F8-06-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-07",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_cross",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（9 次失败）",
+      "row_count": 22,
+      "meta": {
+        "n_fails": 9,
+        "cross_bucket": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-07-E1",
+          "group_key": [
+            "dave",
+            "192.0.2.20"
+          ],
+          "support_log_ids": [
+            "DEV-F8-07-L001",
+            "DEV-F8-07-L002",
+            "DEV-F8-07-L004",
+            "DEV-F8-07-L005",
+            "DEV-F8-07-L007",
+            "DEV-F8-07-L008",
+            "DEV-F8-07-L010",
+            "DEV-F8-07-L011",
+            "DEV-F8-07-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-08",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_inbucket",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（6 次失败）",
+      "row_count": 18,
+      "meta": {
+        "n_fails": 6,
+        "cross_bucket": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-08-E1",
+          "group_key": [
+            "dave",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F8-08-L001",
+            "DEV-F8-08-L002",
+            "DEV-F8-08-L004",
+            "DEV-F8-08-L005",
+            "DEV-F8-08-L007",
+            "DEV-F8-08-L008"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-09",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_cross",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（5 次失败）",
+      "row_count": 16,
+      "meta": {
+        "n_fails": 5,
+        "cross_bucket": true
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-09-E1",
+          "group_key": [
+            "bob",
+            "198.51.100.21"
+          ],
+          "support_log_ids": [
+            "DEV-F8-09-L001",
+            "DEV-F8-09-L002",
+            "DEV-F8-09-L004",
+            "DEV-F8-09-L005",
+            "DEV-F8-09-L007"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    },
+    {
+      "scenario_id": "DEV-F8-10",
+      "split": "dev",
+      "family": "F8",
+      "pattern_tag": "mixed_success_bg_inbucket",
+      "description": "活动内穿插同身份 Success（不清零）及多组无关背景（9 次失败）",
+      "row_count": 22,
+      "meta": {
+        "n_fails": 9,
+        "cross_bucket": false
+      },
+      "reference_events": [
+        {
+          "event_id": "DEV-F8-10-E1",
+          "group_key": [
+            "heidi",
+            "203.0.113.15"
+          ],
+          "support_log_ids": [
+            "DEV-F8-10-L001",
+            "DEV-F8-10-L002",
+            "DEV-F8-10-L004",
+            "DEV-F8-10-L005",
+            "DEV-F8-10-L007",
+            "DEV-F8-10-L008",
+            "DEV-F8-10-L010",
+            "DEV-F8-10-L011",
+            "DEV-F8-10-L013"
+          ]
+        }
+      ],
+      "review_status": "pending_user"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+crosshair-tool==0.0.114
+hypothesis==6.170.17
+icontract==2.7.3
+openai==2.45.0
+python-dotenv==1.2.2

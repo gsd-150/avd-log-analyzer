@@ -1,0 +1,55 @@
+<style>
+[data-testid="stAppViewContainer"] {
+  color: #172537;
+  background-color: #f4f7fb;
+  background-image: linear-gradient(#234b790d 1px, transparent 1px),
+                    linear-gradient(90deg, #234b790d 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+[data-testid="stMainBlockContainer"] {
+  max-width: 1180px;
+  padding-top: clamp(3rem, 7vw, 5rem);
+  padding-bottom: 4rem;
+}
+.analysis-heading {
+  border: 1px dashed #7694b3;
+  background: #fcfdff;
+  padding: clamp(1.5rem, 4.5vw, 3.8rem);
+  margin-bottom: 1.4rem;
+}
+.analysis-heading h1 {
+  font-family: "IBM Plex Sans", "Microsoft YaHei UI", sans-serif;
+  color: #132c46;
+  font-size: clamp(2rem, 4.4vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -.04em;
+  line-height: 1.12;
+  margin: .32rem 0 .85rem;
+  padding: 0;
+}
+.analysis-heading p { color: #445c72; margin: 0; }
+.analysis-heading .analysis-kicker {
+  color: #165998;
+  font: 600 .76rem/1.3 "IBM Plex Mono", Consolas, monospace;
+  letter-spacing: .12em;
+}
+[data-testid="stFileUploaderDropzone"], [data-testid="stMetric"] {
+  background: #fcfdff;
+  border: 1px solid #bacce0;
+  border-radius: .35rem;
+}
+[data-testid="stMetric"] { padding: .75rem 1rem; }
+[data-testid="stMetricValue"] { font-variant-numeric: tabular-nums; color: #132c46; }
+[data-testid="stTextArea"] textarea {
+  resize: vertical !important;
+  line-height: 1.65;
+  padding: .9rem 1rem;
+  background: #fff;
+}
+@supports (field-sizing: content) {
+  [data-testid="stTextArea"] textarea { field-sizing: content; height: auto !important; }
+  .st-key-trusted_text textarea { min-height: 176px; }
+  [class*="st-key-review_"] textarea { min-height: 320px; }
+}
+[data-testid="stButtonGroup"] button { white-space: normal; }
+</style>

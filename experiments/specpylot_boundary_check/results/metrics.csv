@@ -1,0 +1,7 @@
+﻿phase,target_id,sample,selection,eligibility,precondition_valid,orig_crosshair,orig_hypothesis,mutants,crosshair_kills,hypothesis_kills,union_kills,crosshair_inconclusive,C_crosshair,C_hypothesis,C_union
+P0,F1,P0-F1-r0,model_response,primary,True,PASSED,PASSED,4,4,4,4,0,1.0,1.0,1.0
+P0,F2,P0-F2-r0,model_response,exploratory,True,INCONCLUSIVE,PASSED,5,5,5,5,0,1.0,1.0,1.0
+P0,F3,P0-F3-r0,model_response,exploratory,True,INCONCLUSIVE,PASSED,3,2,2,2,1,0.6666666666666666,0.6666666666666666,0.6666666666666666
+P1,F1,P1-F1-r1,carried_forward_no_qualified_survivor,primary,True,PASSED,PASSED,4,4,4,4,0,1.0,1.0,1.0
+P1,F2,P1-F2-r1,carried_forward_no_qualified_survivor,exploratory,True,INCONCLUSIVE,PASSED,5,5,5,5,0,1.0,1.0,1.0
+P1,F3,P1-F3-r1,model_response,exploratory,True,INCONCLUSIVE,PASSED,3,2,2,2,1,0.6666666666666666,0.6666666666666666,0.6666666666666666

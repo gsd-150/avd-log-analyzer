@@ -1,0 +1,9 @@
+mutation_id,target_module,fault_description,probe_name,baseline_passed,mutant_killed,status,evidence
+M1,detectors.py (B1),B1 threshold mutated from `count >= K` to `count > K`,A01-01 (exact 5 failures),True,True,KILLED,"baseline_equal=True; mutant_missing=1, mutant_extra=0, duplicate_actual=False"
+M2,detectors.py (B1),B1 boundary mutated to exclude exact 600s (`<= t - W`),A01-03 (exact 600s span),True,True,KILLED,"baseline_equal=True; mutant_missing=1, mutant_extra=0, duplicate_actual=False"
+M3,detectors.py (B1),B1 identity grouping ignores `source_ip` (username only),A01-04 (4 fails ip1 + 1 fail ip2),True,True,KILLED,"baseline_equal=True; mutant_missing=0, mutant_extra=1, duplicate_actual=False"
+M4,detectors.py (B1),B1 counts same-second records row-by-row instead of grouping by timestamp,A01-03 bonus ② (same-second 6th failure),True,True,KILLED,"baseline_equal=True; mutant_missing=0, mutant_extra=1, duplicate_actual=False"
+M5,preprocess.py,Disable exact retransmission deduplication on identical `log_id`,4 unique logs + 1 exact retransmission (must not reach K=5),True,True,KILLED,"baseline_unique=4, mutant_unique=5"
+M6,preprocess.py,Deduplicate distinct `log_id`s by identical business payload,5 distinct log_ids at identical second (must keep all 5),True,True,KILLED,"baseline_unique=5, mutant_unique=1"
+M7,aggregate.py (B2),B2 force-merges disjoint B1 signals of the same identity,T08_two_bursts_gap_601s (2 disjoint bursts -> must stay 2 events),True,True,KILLED,"baseline_events=2, oracle_events=2, mutant_events=1"
+M8,evaluation.py (D4 matcher),Matcher double-counts TP when 1 prediction overlaps 2 gold events at IoU >= 0.50,A01-06 overmerge (1 pred vs 2 gold at IoU=0.50 -> must cap at TP=1),True,True,KILLED,"baseline_tp=1 (fp=0, fn=1), mutant_tp=2"

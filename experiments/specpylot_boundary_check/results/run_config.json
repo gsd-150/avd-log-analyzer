@@ -1,0 +1,48 @@
+{
+  "python": "3.12.13",
+  "operating_system": "Windows",
+  "packages": {
+    "crosshair-tool": "0.0.114",
+    "z3-solver": "5.4.1.0",
+    "hypothesis": "6.170.17",
+    "icontract": "2.7.3",
+    "openai": "2.45.0",
+    "python-dotenv": "1.2.2"
+  },
+  "crosshair_per_condition_seconds": 15.0,
+  "hypothesis_seed": 20261130,
+  "hypothesis_max_examples": 1000,
+  "workers": 4,
+  "independent_samples_per_target": 1,
+  "p0_max_repair_rounds": 2,
+  "p1_max_refinement_rounds": 1,
+  "eligibility": {
+    "primary": "Guard accepts plus CrossHair and Hypothesis both PASSED on original.",
+    "exploratory": "Guard accepts plus Hypothesis PASSED and CrossHair INCONCLUSIVE on original."
+  },
+  "experiment_source_sha256": {
+    "targets.py": "e64aad269a9037bd37cd9ff2835803ea55c77d93fcbd49d0aa6806a7cf9b9759",
+    "mutants.py": "fa27f7ba792daa12ec93bddd0ed129ca4745acaa169e54ad8b1240e4153a6a09",
+    "valid_inputs.py": "d01416ad914328db137ae428b3b3610fce8360871a31cf7144d7017da2e87699",
+    "reference_specs.py": "ca640b79aaee2f78e37917cf694d034f5dcee792c60bb6b97751e97831c287f9",
+    "contracts.py": "5044f34243405dc485a7ba4bd0d286a35db34c653535283fb9d46102b88555b7",
+    "verifier.py": "779ae10d56219a08c7e794c3610e21669030a2b705f45ffbcda004f360b3dd74",
+    "evaluation.py": "6b1f7da17ef5370ae0fc425eab1a9fd641ba3c3f3efc2e03e97b2875e085189a",
+    "run_experiment.py": "6f7f71fa901175986a972daf47198cceee7c644e0058c7c4d3db38d9369f702e",
+    "requirements.txt": "0158e674d8ad831b7b314b37e7f994c61c5097c075dd6b59d2506708fc5a553d",
+    "docs/experiment_protocol.md": "4612820e7e30450331d98f4f7190845afb731eb2843b343ef03904d878fea229"
+  },
+  "window_v2_source_sha256": {
+    "src/window_v2/__init__.py": "dfd59fa0632fb3be2eb2343d264786543c77c7d10ab01e3d2f8c942d9c0dbc79",
+    "src/window_v2/aggregate.py": "0098d2953520d91f91760034e580c87ba4ce3a6eddcc499cbb7542dfbab2c7c9",
+    "src/window_v2/contracts.py": "8387686283bf62c776364d2765f12095123293911065e0e679b7bb0e5a948120",
+    "src/window_v2/detectors.py": "31a3eeca717e891d7728d322fb2db007ee348237730216a5770976e059c0708f",
+    "src/window_v2/evaluation.py": "2fac472ac1b9b2ea60738ab9cede5e3e2760f3341d1741538bd8426b3eb80791",
+    "src/window_v2/oracle.py": "fa5dc85e4ae1b9c5c5423594b5ed8c5850df36cf1ecb39281ead4c5e09445e86",
+    "src/window_v2/preprocess.py": "fe91ce959947b3498ddfd9e2e9dac6b5fa4138cf95bd5bf971e197954e107b08",
+    "src/window_v2/s3_cases.py": "f04dfb551b40af3f9b786f29643f43454d634531b3c36e4a668d852903ce398b",
+    "src/window_v2/sql_verifier.py": "8f7e2ba2e66d5799e9ef80517c595053da0ce07d92c8261b44821a0fac6d352a",
+    "src/window_v2/synthetic_generator.py": "fbc4ba812ed5bbc02b9ab9c5d2d3d48e0ce09e24edff611c97dda0dab52a763f",
+    ".venv/pyvenv.cfg": "b98e24e2c66eb59253ea4c01190d2d9c63ae3c9e18b837cdf506cf203b38de8f"
+  }
+}

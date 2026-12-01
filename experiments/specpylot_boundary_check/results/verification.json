@@ -1,0 +1,2809 @@
+{
+  "phases": {
+    "P0": {
+      "rows": [
+        {
+          "phase": "P0",
+          "target_id": "F1",
+          "mutant_id": "F1-M1",
+          "category": "closed_to_open",
+          "sample": "P0-F1-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": -1,
+              "window_sec": 1
+            },
+            "output": false,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F1",
+          "mutant_id": "F1-M2",
+          "category": "window_off_by_one_wide",
+          "sample": "P0-F1-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": -2,
+              "window_sec": 1
+            },
+            "output": true,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F1",
+          "mutant_id": "F1-M3",
+          "category": "missing_direction_bound",
+          "sample": "P0-F1-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": 1,
+              "window_sec": 1
+            },
+            "output": true,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F1",
+          "mutant_id": "F1-M4",
+          "category": "symmetric_window",
+          "sample": "P0-F1-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": 1,
+              "window_sec": 1
+            },
+            "output": true,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F2",
+          "mutant_id": "F2-M1",
+          "category": "threshold_strict_gt",
+          "sample": "P0-F2-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                0
+              ],
+              "window_sec": 1,
+              "threshold": 2
+            },
+            "output": [],
+            "condition_line": 11
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F2",
+          "mutant_id": "F2-M2",
+          "category": "closed_to_open",
+          "sample": "P0-F2-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                1
+              ],
+              "window_sec": 1,
+              "threshold": 1
+            },
+            "output": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "condition_line": 10
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F2",
+          "mutant_id": "F2-M2b",
+          "category": "window_off_by_one_wide",
+          "sample": "P0-F2-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                2
+              ],
+              "window_sec": 1,
+              "threshold": 1
+            },
+            "output": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "condition_line": 10
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F2",
+          "mutant_id": "F2-M4",
+          "category": "no_same_second_group",
+          "sample": "P0-F2-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                0
+              ],
+              "window_sec": 1,
+              "threshold": 1
+            },
+            "output": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "condition_line": 10
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F2",
+          "mutant_id": "F2-M5",
+          "category": "threshold_off_by_one_loose",
+          "sample": "P0-F2-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                0
+              ],
+              "window_sec": 1,
+              "threshold": 3
+            },
+            "output": [
+              [
+                0,
+                2
+              ]
+            ],
+            "condition_line": 9
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F3",
+          "mutant_id": "F3-M1",
+          "category": "touching_not_merged",
+          "sample": "P0-F3-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "intervals": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "output": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "condition_line": 7
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P0",
+          "target_id": "F3",
+          "mutant_id": "F3-M2",
+          "category": "gap_one_wrongly_merged",
+          "sample": "P0-F3-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "INCONCLUSIVE",
+          "hypothesis_status": "SURVIVED",
+          "min_counterexample": null,
+          "counterexample_engine": null
+        },
+        {
+          "phase": "P0",
+          "target_id": "F3",
+          "mutant_id": "F3-M3",
+          "category": "nested_end_truncated",
+          "sample": "P0-F3-r0",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "intervals": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "output": [
+              [
+                -1,
+                0
+              ]
+            ],
+            "condition_line": 11
+          },
+          "counterexample_engine": "hypothesis"
+        }
+      ],
+      "originals": {
+        "F1": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "PASSED",
+            "messages": [
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 5
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 6
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 7
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.3672
+        },
+        "F2": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "INCONCLUSIVE",
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 78.0183
+        },
+        "F3": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "INCONCLUSIVE",
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 93.2731
+        }
+      },
+      "mutations": {
+        "F1-M1": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -1,
+                "window_sec": 1
+              },
+              "output": false,
+              "condition_line": 8
+            },
+            "checks": 22
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -1,
+                "window_sec": 1
+              },
+              "output": false,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.0903
+        },
+        "F1-M2": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -2,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "checks": 66
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -2,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.1084
+        },
+        "F1-M3": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "checks": 11
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(0, 1, 1) (which returns True)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(0, 1, 1) (which returns True)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(-1, 0, 1) (which returns True)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(-1, 0, 1) (which returns True)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.0356
+        },
+        "F1-M4": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "checks": 14
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(0, 1, 1) (which returns True)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(0, 1, 1) (which returns True)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(-1, 0, 1) (which returns True)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(0, 1, 1) (which returns True)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.034
+        },
+        "F2-M1": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 2
+              },
+              "output": [],
+              "condition_line": 11
+            },
+            "checks": 25
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  17868,
+                  17869,
+                  17870
+                ],
+                "window_sec": 2,
+                "threshold": 3
+              },
+              "output": [],
+              "condition_line": 11
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m1_strict_gt_threshold([17868, 17869, 17870], 2, 3) (which returns [])",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 61.6362
+        },
+        "F2-M2": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  1
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "condition_line": 10
+            },
+            "checks": 90
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  17869,
+                  17870
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  17869,
+                  1
+                ],
+                [
+                  17870,
+                  1
+                ]
+              ],
+              "condition_line": 10
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m2_exclude_exact_window([17869, 17870], 1, 1) (which returns [(17869, 1), (17870, 1)])",
+                "line": 10
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m2_exclude_exact_window([17869, 17870], 1, 2) (which returns [])",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 47.1811
+        },
+        "F2-M2b": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  2
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "condition_line": 10
+            },
+            "checks": 60
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  30056,
+                  30058
+                ],
+                "window_sec": 1,
+                "threshold": 2
+              },
+              "output": [
+                [
+                  30058,
+                  2
+                ]
+              ],
+              "condition_line": 10
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m2b_include_window_plus_one([30056, 30058], 1, 2) (which returns [(30058, 2)])",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 61.9653
+        },
+        "F2-M4": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "condition_line": 10
+            },
+            "checks": 4
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  -1,
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ],
+              "condition_line": 10
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m4_no_same_second_grouping([-1, 0, 0], 1, 1) (which returns [(-1, 1), (0, 2), (0, 3)])",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m4_no_same_second_grouping([-1, 0, 0], 1, 1) (which returns [(-1, 1), (0, 2), (0, 3)])",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 46.3735
+        },
+        "F2-M5": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 3
+              },
+              "output": [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "condition_line": 9
+            },
+            "checks": 28
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  30055,
+                  30056
+                ],
+                "window_sec": 1,
+                "threshold": 3
+              },
+              "output": [
+                [
+                  30056,
+                  2
+                ]
+              ],
+              "condition_line": 9
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m5_loose_threshold([30055, 30056], 1, 3) (which returns [(30056, 2)])",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 61.4721
+        },
+        "F3-M1": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "condition_line": 7
+            },
+            "checks": 79
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "condition_line": 7
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f3_m1_strict_lt_no_touch_merge([(-1, 0), (0, 0)]) (which returns [(-1, 0), (0, 0)])",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 76.7658
+        },
+        "F3-M2": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "INCONCLUSIVE",
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 93.962
+        },
+        "F3-M3": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  -1,
+                  0
+                ]
+              ],
+              "condition_line": 11
+            },
+            "checks": 575
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    -2,
+                    0
+                  ],
+                  [
+                    -1,
+                    -1
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  -2,
+                  -1
+                ]
+              ],
+              "condition_line": 11
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f3_m3_overwrite_nested_end([(-2, 0), (-1, -1)]) (which returns [(-2, -1)])",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f3_m3_overwrite_nested_end([(-1, 1), (0, 0)]) (which returns [(-1, 0)])",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 61.7932
+        }
+      }
+    },
+    "P1": {
+      "rows": [
+        {
+          "phase": "P1",
+          "target_id": "F1",
+          "mutant_id": "F1-M1",
+          "category": "closed_to_open",
+          "sample": "P1-F1-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": -1,
+              "window_sec": 1
+            },
+            "output": false,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F1",
+          "mutant_id": "F1-M2",
+          "category": "window_off_by_one_wide",
+          "sample": "P1-F1-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": -2,
+              "window_sec": 1
+            },
+            "output": true,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F1",
+          "mutant_id": "F1-M3",
+          "category": "missing_direction_bound",
+          "sample": "P1-F1-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": 1,
+              "window_sec": 1
+            },
+            "output": true,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F1",
+          "mutant_id": "F1-M4",
+          "category": "symmetric_window",
+          "sample": "P1-F1-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "primary",
+          "orig_crosshair": "PASSED",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "anchor_ts": 0,
+              "event_ts": 1,
+              "window_sec": 1
+            },
+            "output": true,
+            "condition_line": 8
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F2",
+          "mutant_id": "F2-M1",
+          "category": "threshold_strict_gt",
+          "sample": "P1-F2-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                0
+              ],
+              "window_sec": 1,
+              "threshold": 2
+            },
+            "output": [],
+            "condition_line": 11
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F2",
+          "mutant_id": "F2-M2",
+          "category": "closed_to_open",
+          "sample": "P1-F2-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                1
+              ],
+              "window_sec": 1,
+              "threshold": 1
+            },
+            "output": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "condition_line": 10
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F2",
+          "mutant_id": "F2-M2b",
+          "category": "window_off_by_one_wide",
+          "sample": "P1-F2-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                2
+              ],
+              "window_sec": 1,
+              "threshold": 1
+            },
+            "output": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "condition_line": 10
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F2",
+          "mutant_id": "F2-M4",
+          "category": "no_same_second_group",
+          "sample": "P1-F2-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                0
+              ],
+              "window_sec": 1,
+              "threshold": 1
+            },
+            "output": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            "condition_line": 10
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F2",
+          "mutant_id": "F2-M5",
+          "category": "threshold_off_by_one_loose",
+          "sample": "P1-F2-r1",
+          "selection": "carried_forward_no_qualified_survivor",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "timestamps": [
+                0,
+                0
+              ],
+              "window_sec": 1,
+              "threshold": 3
+            },
+            "output": [
+              [
+                0,
+                2
+              ]
+            ],
+            "condition_line": 9
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F3",
+          "mutant_id": "F3-M1",
+          "category": "touching_not_merged",
+          "sample": "P1-F3-r1",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "intervals": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "output": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "condition_line": 7
+          },
+          "counterexample_engine": "hypothesis"
+        },
+        {
+          "phase": "P1",
+          "target_id": "F3",
+          "mutant_id": "F3-M2",
+          "category": "gap_one_wrongly_merged",
+          "sample": "P1-F3-r1",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "INCONCLUSIVE",
+          "hypothesis_status": "SURVIVED",
+          "min_counterexample": null,
+          "counterexample_engine": null
+        },
+        {
+          "phase": "P1",
+          "target_id": "F3",
+          "mutant_id": "F3-M3",
+          "category": "nested_end_truncated",
+          "sample": "P1-F3-r1",
+          "selection": "model_response",
+          "precondition_valid": true,
+          "eligibility": "exploratory",
+          "orig_crosshair": "INCONCLUSIVE",
+          "orig_hypothesis": "PASSED",
+          "attempt_error": null,
+          "crosshair_status": "KILLED",
+          "hypothesis_status": "KILLED",
+          "min_counterexample": {
+            "input": {
+              "intervals": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  0
+                ]
+              ]
+            },
+            "output": [
+              [
+                -1,
+                0
+              ]
+            ],
+            "condition_line": 11
+          },
+          "counterexample_engine": "hypothesis"
+        }
+      ],
+      "originals": {
+        "F1": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "PASSED",
+            "messages": [
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 5
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 6
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 7
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.362
+        },
+        "F2": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "INCONCLUSIVE",
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 76.7182
+        },
+        "F3": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "INCONCLUSIVE",
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 91.9451
+        }
+      },
+      "mutations": {
+        "F1-M1": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -1,
+                "window_sec": 1
+              },
+              "output": false,
+              "condition_line": 8
+            },
+            "checks": 22
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -1,
+                "window_sec": 1
+              },
+              "output": false,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m1_strict_lt_window(0, -1, 1) (which returns False)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.0881
+        },
+        "F1-M2": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -2,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "checks": 66
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": -2,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m2_off_by_one_wide(0, -2, 1) (which returns True)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.0809
+        },
+        "F1-M3": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "checks": 11
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(0, 1, 1) (which returns True)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(0, 1, 1) (which returns True)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(-1, 0, 1) (which returns True)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m3_allow_future(-1, 0, 1) (which returns True)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.0046
+        },
+        "F1-M4": {
+          "precondition_valid": true,
+          "fixed_inputs": 8,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "checks": 14
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "anchor_ts": 0,
+                "event_ts": 1,
+                "window_sec": 1
+              },
+              "output": true,
+              "condition_line": 8
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(0, 1, 1) (which returns True)",
+                "line": 5
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(0, 1, 1) (which returns True)",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(-1, 0, 1) (which returns True)",
+                "line": 7
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f1_m4_symmetric_abs(0, 1, 1) (which returns True)",
+                "line": 8
+              },
+              {
+                "state": "CONFIRMED",
+                "text": "Confirmed over all paths.",
+                "line": 9
+              }
+            ]
+          },
+          "seconds": 1.0026
+        },
+        "F2-M1": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 2
+              },
+              "output": [],
+              "condition_line": 11
+            },
+            "checks": 25
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  17868,
+                  17869,
+                  17870
+                ],
+                "window_sec": 2,
+                "threshold": 3
+              },
+              "output": [],
+              "condition_line": 11
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m1_strict_gt_threshold([17868, 17869, 17870], 2, 3) (which returns [])",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 62.7155
+        },
+        "F2-M2": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  1
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "condition_line": 10
+            },
+            "checks": 90
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  17869,
+                  17870
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  17869,
+                  1
+                ],
+                [
+                  17870,
+                  1
+                ]
+              ],
+              "condition_line": 10
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m2_exclude_exact_window([17869, 17870], 1, 1) (which returns [(17869, 1), (17870, 1)])",
+                "line": 10
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m2_exclude_exact_window([17869, 17870], 1, 2) (which returns [])",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 47.8609
+        },
+        "F2-M2b": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  2
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  2
+                ]
+              ],
+              "condition_line": 10
+            },
+            "checks": 60
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  30056,
+                  30058
+                ],
+                "window_sec": 1,
+                "threshold": 2
+              },
+              "output": [
+                [
+                  30058,
+                  2
+                ]
+              ],
+              "condition_line": 10
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m2b_include_window_plus_one([30056, 30058], 1, 2) (which returns [(30058, 2)])",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 62.5434
+        },
+        "F2-M4": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ]
+              ],
+              "condition_line": 10
+            },
+            "checks": 4
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  -1,
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 1
+              },
+              "output": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  0,
+                  2
+                ],
+                [
+                  0,
+                  3
+                ]
+              ],
+              "condition_line": 10
+            },
+            "messages": [
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m4_no_same_second_grouping([-1, 0, 0], 1, 1) (which returns [(-1, 1), (0, 2), (0, 3)])",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m4_no_same_second_grouping([-1, 0, 0], 1, 1) (which returns [(-1, 1), (0, 2), (0, 3)])",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 47.1301
+        },
+        "F2-M5": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  0,
+                  0
+                ],
+                "window_sec": 1,
+                "threshold": 3
+              },
+              "output": [
+                [
+                  0,
+                  2
+                ]
+              ],
+              "condition_line": 9
+            },
+            "checks": 28
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "timestamps": [
+                  30055,
+                  30056
+                ],
+                "window_sec": 1,
+                "threshold": 3
+              },
+              "output": [
+                [
+                  30056,
+                  2
+                ]
+              ],
+              "condition_line": 9
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f2_m5_loose_threshold([30055, 30056], 1, 3) (which returns [(30056, 2)])",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 62.8004
+        },
+        "F3-M1": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "condition_line": 7
+            },
+            "checks": 79
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  -1,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ]
+              ],
+              "condition_line": 7
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f3_m1_strict_lt_no_touch_merge([(-1, 0), (0, 0)]) (which returns [(-1, 0), (0, 0)])",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 79.607
+        },
+        "F3-M2": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "PASSED",
+            "checks": 1000
+          },
+          "crosshair": {
+            "status": "INCONCLUSIVE",
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 95.2643
+        },
+        "F3-M3": {
+          "precondition_valid": true,
+          "fixed_inputs": 9,
+          "fixed_rejections": [],
+          "hypothesis": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  -1,
+                  0
+                ]
+              ],
+              "condition_line": 11
+            },
+            "checks": 575
+          },
+          "crosshair": {
+            "status": "REFUTED",
+            "witness": {
+              "input": {
+                "intervals": [
+                  [
+                    -2,
+                    0
+                  ],
+                  [
+                    -1,
+                    -1
+                  ]
+                ]
+              },
+              "output": [
+                [
+                  -2,
+                  -1
+                ]
+              ],
+              "condition_line": 11
+            },
+            "messages": [
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 6
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 7
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 8
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f3_m3_overwrite_nested_end([(-2, 0), (-1, -1)]) (which returns [(-2, -1)])",
+                "line": 9
+              },
+              {
+                "state": "CANNOT_CONFIRM",
+                "text": "Not confirmed.",
+                "line": 10
+              },
+              {
+                "state": "POST_FAIL",
+                "text": "false when calling f3_m3_overwrite_nested_end([(-1, 1), (0, 0)]) (which returns [(-1, 0)])",
+                "line": 11
+              }
+            ]
+          },
+          "seconds": 65.1741
+        }
+      }
+    }
+  },
+  "metrics": [
+    {
+      "phase": "P0",
+      "target_id": "F1",
+      "sample": "P0-F1-r0",
+      "selection": "model_response",
+      "eligibility": "primary",
+      "precondition_valid": true,
+      "orig_crosshair": "PASSED",
+      "orig_hypothesis": "PASSED",
+      "mutants": 4,
+      "crosshair_kills": 4,
+      "hypothesis_kills": 4,
+      "union_kills": 4,
+      "crosshair_inconclusive": 0,
+      "C_crosshair": 1.0,
+      "C_hypothesis": 1.0,
+      "C_union": 1.0
+    },
+    {
+      "phase": "P0",
+      "target_id": "F2",
+      "sample": "P0-F2-r0",
+      "selection": "model_response",
+      "eligibility": "exploratory",
+      "precondition_valid": true,
+      "orig_crosshair": "INCONCLUSIVE",
+      "orig_hypothesis": "PASSED",
+      "mutants": 5,
+      "crosshair_kills": 5,
+      "hypothesis_kills": 5,
+      "union_kills": 5,
+      "crosshair_inconclusive": 0,
+      "C_crosshair": 1.0,
+      "C_hypothesis": 1.0,
+      "C_union": 1.0
+    },
+    {
+      "phase": "P0",
+      "target_id": "F3",
+      "sample": "P0-F3-r0",
+      "selection": "model_response",
+      "eligibility": "exploratory",
+      "precondition_valid": true,
+      "orig_crosshair": "INCONCLUSIVE",
+      "orig_hypothesis": "PASSED",
+      "mutants": 3,
+      "crosshair_kills": 2,
+      "hypothesis_kills": 2,
+      "union_kills": 2,
+      "crosshair_inconclusive": 1,
+      "C_crosshair": 0.6666666666666666,
+      "C_hypothesis": 0.6666666666666666,
+      "C_union": 0.6666666666666666
+    },
+    {
+      "phase": "P1",
+      "target_id": "F1",
+      "sample": "P1-F1-r1",
+      "selection": "carried_forward_no_qualified_survivor",
+      "eligibility": "primary",
+      "precondition_valid": true,
+      "orig_crosshair": "PASSED",
+      "orig_hypothesis": "PASSED",
+      "mutants": 4,
+      "crosshair_kills": 4,
+      "hypothesis_kills": 4,
+      "union_kills": 4,
+      "crosshair_inconclusive": 0,
+      "C_crosshair": 1.0,
+      "C_hypothesis": 1.0,
+      "C_union": 1.0
+    },
+    {
+      "phase": "P1",
+      "target_id": "F2",
+      "sample": "P1-F2-r1",
+      "selection": "carried_forward_no_qualified_survivor",
+      "eligibility": "exploratory",
+      "precondition_valid": true,
+      "orig_crosshair": "INCONCLUSIVE",
+      "orig_hypothesis": "PASSED",
+      "mutants": 5,
+      "crosshair_kills": 5,
+      "hypothesis_kills": 5,
+      "union_kills": 5,
+      "crosshair_inconclusive": 0,
+      "C_crosshair": 1.0,
+      "C_hypothesis": 1.0,
+      "C_union": 1.0
+    },
+    {
+      "phase": "P1",
+      "target_id": "F3",
+      "sample": "P1-F3-r1",
+      "selection": "model_response",
+      "eligibility": "exploratory",
+      "precondition_valid": true,
+      "orig_crosshair": "INCONCLUSIVE",
+      "orig_hypothesis": "PASSED",
+      "mutants": 3,
+      "crosshair_kills": 2,
+      "hypothesis_kills": 2,
+      "union_kills": 2,
+      "crosshair_inconclusive": 1,
+      "C_crosshair": 0.6666666666666666,
+      "C_hypothesis": 0.6666666666666666,
+      "C_union": 0.6666666666666666
+    }
+  ],
+  "paired_delta_c_union": {
+    "F1": 0.0,
+    "F2": 0.0,
+    "F3": 0.0
+  }
+}
