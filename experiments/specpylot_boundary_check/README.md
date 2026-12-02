@@ -6,13 +6,11 @@ This experiment tests contracts written by a language model against 12 deliberat
 
 ## Experiment Setup
 
-- **Target functions (`targets.py`)**: three pure functions extracted from the temporal detection and interval aggregation logic:
-  - `F1`: closed-window membership check (`in_closed_window`)
-  - `F2`: sliding-window anchor alert emission (`sliding_window_alerts`)
-  - `F3`: closed-interval union merge (`merge_closed_intervals`)
-- **Mutants (`mutants.py`)**: 12 non-equivalent single-point boundary mutants (4 on `F1`, 5 on `F2`, 3 on `F3`), verified by manual Gold L3 reference specs (`12/12` killed) vs weak L1 specs (`0/12` killed) and vacuous L0 controls (rejected by pre-checks).
-- **Verifiers (`verifier.py`)**: CrossHair symbolic execution (15s per postcondition) and Hypothesis property-based testing (1,000 examples per target).
-- **Sampling (`run_experiment.py`)**: `deepseek-flash` (`temperature=0`, thinking disabled), with one initial pass (`P0`) and one counterexample-guided refinement pass (`P1`) when a mutant survives.
+The three functions in `targets.py` test whether a time falls inside a closed window (`F1`, `in_closed_window`), decide when a sliding window raises an alert (`F2`, `sliding_window_alerts`), and merge closed intervals (`F3`, `merge_closed_intervals`). `mutants.py` changes one boundary condition at a time, with four variants for `F1`, five for `F2`, and three for `F3`.
+
+As a control, the hand-written L3 contracts caught all 12 errors. The weaker L1 contracts caught none, and the preliminary checks rejected the vacuous L0 contracts. `verifier.py` gives CrossHair 15 seconds per postcondition and runs 1,000 Hypothesis examples per target.
+
+For the model runs, `run_experiment.py` calls `deepseek-flash` at `temperature=0` with thinking disabled. If a fault survives the first contract (`P0`), the model gets its counterexample and one opportunity to revise the contract (`P1`).
 
 ## Summary Results
 
@@ -25,9 +23,9 @@ This experiment tests contracts written by a language model against 12 deliberat
 
 ### Surviving Mutant (`F3-M2`: One-Unit Gap Merge)
 
-On input `[(0, 0), (1, 1)]`, the reference implementation returns `[(0, 0), (1, 1)]`, while mutant `F3-M2` merges across the gap and returns `[(0, 1)]`. The generated `F3` postconditions verify input coverage, sorted disjoint output, and overall min/max endpoints, all of which still hold for `[(0, 1)]`. Supplying the failing input, expected output, and mutant output in `P1` produced the exact same postcondition text (`11/12 -> 11/12`).
+The merged interval `[(0, 1)]` satisfies every condition the model wrote. It covers both inputs, is sorted and disjoint, and has the expected outer endpoints. What it adds is the space *between* 0 and 1. Even after seeing the input and both outputs, the model returned the same postcondition, leaving the score at 11 of 12.
 
-`verify_interval_coverage.py` provides a standalone deterministic endpoint-and-midpoint probe demonstrating the continuous-coverage invariant needed to detect the one-unit gap; it is separate from the LLM-generated specs recorded in `results/frozen_specs.jsonl`.
+`verify_interval_coverage.py` illustrates the missing check by probing the endpoints and the midpoint. The archived model contracts in `results/frozen_specs.jsonl` are the ones scored in the table.
 
 ## Offline Reproduction
 

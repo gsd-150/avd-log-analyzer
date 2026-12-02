@@ -470,9 +470,9 @@ def _write_casebook(
     )
 
     picks = [
-        ("案例 1：F3 跨桶漏检（B0 失效 vs B2 检出）", f3_case),
-        ("案例 2：F5 长活动拆分（B0 切碎 vs B2/B3 完整还原）", f5_case),
-        ("案例 3：F6 邻近双活动桥接（B2 误合并 vs B3_gap_180 切分与回看污染权衡）", f6_b3_iou70_drop or f6_bridge),
+        ("案例 1　五次失败登录恰好跨过窗口边界（F3）", f3_case),
+        ("案例 2　一段持续约二十分钟的登录活动产生了几条告警（F5）", f5_case),
+        ("案例 3　两段相邻的登录活动为什么会被算作同一件事（F6）", f6_b3_iou70_drop or f6_bridge),
     ]
     if f5_b3_split:
         picks.append(("案例 4：F5 长活动上 B3 拆分代价案例", f5_b3_split))
@@ -480,9 +480,9 @@ def _write_casebook(
         picks.append(("案例 5：F6 上 B3 仍未完全解决的边界案例", f6_b3_still_fn))
 
     lines = [
-        "# S6 冻结正式测试代表性案例账本（Casebook）",
+        "# 十分钟登录窗口里的三种典型情况",
         "",
-        "以下案例全部来自已冻结的 160 条独立测试轨迹（`data/window_v2/test/`），用于直观解释 B0 / B1 / B2 / B3 (`B3_gap_180`) 在检出、重复告警、长活动拆分、桥接误合并与窗口层 600s 回看污染上的真实机制与权衡。",
+        "下面的例子选自 160 条独立的合成测试记录（`data/window_v2/test/`）。每张表都把程序发出的告警与预先标注的登录事件逐一对照。B0 按固定窗口计数，B1 使用滑动窗口，B2 合并含有相同登录记录的信号，B3 还会按信号之间的时间间隔分组（`B3_gap_180`）。",
         "",
     ]
 
@@ -495,7 +495,7 @@ def _write_casebook(
         lines.append("")
         lines.append(f"- **场景说明**：{m['description']}（CSV：`data/window_v2/test/scenarios/{sid}.csv`，共 {m['row_count']} 行）")
         ref_str = "; ".join(f"`{g.event_id}` ({g.group_key[0]}/{g.group_key[1]}, {len(g.support_log_ids)} 条失败)" for g in golds)
-        lines.append(f"- **独立预设参考活动**：{ref_str}")
+        lines.append(f"- **预先标注的事件**：{ref_str}")
         lines.append("")
         lines.append("| 配置 | 预测事件数 | TP / FP / FN (`IoU≥0.50`) | F1 (`≥0.50`) | F1 (`≥0.70`) | 重复告警 | 误合并候选 | 拆分数 | 支持覆盖率 |")
         lines.append("|---|---:|---|---:|---:|---:|---:|---:|---:|")
