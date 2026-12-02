@@ -1,13 +1,10 @@
-# AVD Login Log Temporal Window Analysis & Alert Aggregation
+# AVD Login Log Analyzer
 
-Deterministic anomaly detection, multi-path verification, and event-level alert aggregation for remote desktop (Azure Virtual Desktop / RDP) authentication logs.
+A burst of failed remote desktop logins can straddle the boundary between two ten-minute windows. Count each window separately and both counts can fall below the alert threshold. A sliding window catches more of these bursts, but it can also raise a fresh alert on every failed login in the same burst.
 
-The repository combines a local Streamlit log inspection application (`app.py`, `src/`) with two empirical studies on temporal detection and contract verification:
+The local Streamlit app lets you open a CSV, switch between fixed and sliding windows, and inspect the log entries behind an alert. The experiments in `src/window_v2/` compare ways to group overlapping alerts and check whether two nearby bursts still show up as separate events. All examples and test logs are synthetic, so you can run the analysis offline.
 
-1. **Temporal Window Detection & Alert Aggregation (`src/window_v2/`)**: compares fixed 10-minute UTC buckets (`B0`), closed sliding windows (`B1`), shared-evidence connected-component aggregation (`B2`), bounded session-closure aggregation (`B3`), and an exact $O(n)$ interval sweep-line reformulation (`B2_opt`).
-2. **Executable Specification Boundary Check (`experiments/specpylot_boundary_check/`)**: evaluates whether LLM-generated `icontract` postconditions that pass checks on reference implementations catch 12 controlled boundary mutants under CrossHair and Hypothesis.
-
-> Data note: all bundled logs and evaluation trajectories are synthetic. The repository does not connect to Azure, Entra ID, or production authentication systems.
+A separate experiment in `experiments/specpylot_boundary_check/` tests whether Python postconditions written by a language model can catch small changes to boundary behavior.
 
 ## Repository Layout
 
