@@ -1,6 +1,8 @@
-# Executable Specification Boundary Check (`specpylot_boundary_check`)
+# Can generated Python contracts catch boundary errors?
 
-Controlled experiment testing whether LLM-generated `icontract` specifications that pass checks on reference implementations actually catch boundary faults across 12 synthetic mutants.
+Two intervals, `[(0, 0), (1, 1)]`, should stay separate when they are merged. A faulty implementation returns `[(0, 1)]`. Both outputs cover the original endpoints, so a postcondition that checks only the endpoints will pass in either case.
+
+This experiment tests contracts written by a language model against 12 deliberately introduced boundary errors in three functions. CrossHair and Hypothesis check the reference implementations and the faulty versions. The results below show which errors the contracts caught on the first attempt and after the model saw a counterexample.
 
 ## Experiment Setup
 

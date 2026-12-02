@@ -1,13 +1,12 @@
-# Temporal Window Detection and Scalable Alert Aggregation (`window_v2`)
+# Detecting login bursts across ten-minute windows
 
-Empirical summary for `src/window_v2/`, covering formal detection/aggregation contracts, four-way verification, frozen test evaluation, and $O(n^2) \to O(n)$ complexity optimization.
+Five failed logins between 09:08 and 09:12 UTC can fall into two different ten-minute buckets. If neither bucket contains all five, the fixed-window rule (`B0`) misses the burst. A sliding window (`B1`) counts failures across the boundary. During a long burst, though, it can flag the same attempts many times.
 
-## 1. Problem and Formal Contracts
+This report compares ways to group those alerts and measures the cost of storing the login IDs behind each one. The test uses synthetic remote desktop login records.
 
-Fixed 10-minute UTC buckets (`B0`, `W = 600s`, `K = 5`) split login bursts that cross clock boundaries (such as `09:08-09:12 UTC`) and fragment long-running attempts. Replacing fixed buckets with a raw sliding window (`B1`) introduces two practical failures:
+## 1. What counts as an event
 
-1. **Duplicate alert explosion**: emitting a signal at every anchor timestamp where the window count reaches `K` multiplies alerts per incident.
-2. **Evidence materialization blow-up**: storing full `support_log_ids` per signal scales with $m = \sum |\text{support}|$, reaching $O(\min(n, W) \cdot n)$ under dense bursts.
+For each account and source IP, the detector counts failures over the last 600 seconds. Once the count reaches five, each qualifying timestamp produces a signal. In a dense burst, the same login ID can appear in the evidence for hundreds of signals. The naive implementation stores all of those references, so its memory use grows with the sum of the window sizes.
 
 All evaluated methods share a single preprocessing contract:
 - **Time & Identity (D1)**: integer UTC seconds; strict `(username, source_ip)` isolation; only `status == "Failed"` rows count (`Success` neither increments nor resets); closed lookback window `[t - 600, t]` (600s included, 601s excluded); one signal per distinct anchor second `t` with count `>= 5`.
@@ -36,11 +35,13 @@ Dev (`data/window_v2/dev/`, 80 trajectories) and test (`data/window_v2/test/`, 1
 | `B2` | `0.9643` | `[0.9515, 0.9767]` | `1.0000 / 0.9310` | `162 / 0 / 12` | `0` | `12` | `0` | `0.8929` | `20 / 20` (100%) |
 | `B3` (`gap=180s`) | `1.0000` | `[1.0000, 1.0000]` | `1.0000 / 1.0000` | `174 / 0 / 0` | `0` | `12` | `12` | `0.9310` | `20 / 20` (100%) |
 
-Key observations:
-1. Raw sliding window (`B1`) hurts event-level quality (`B1 - B0 = -0.1373`, 95% CI `[-0.1798, -0.0915]`) due to 485 duplicate alerts.
-2. Shared-evidence aggregation (`B2`) delivers the main improvement (`B2 - B0 = +0.4362`, 95% CI `[+0.3786, +0.4893]`, zero negative-scenario false alarms), leaving 12 false negatives from bridged adjacent bursts (`F6`, gap `< 600s`).
-3. On the dev split, total-span limits (`1200s` / `1800s`) split long bursts (`F5`) without resolving short-span bridges, whereas inter-anchor gap closure (`B3_gap_180`) separates all 12 `F6` bridges (`B3 - B2 = +0.0357`, 95% CI `[+0.0233, +0.0485]`). However, `OverM = 12` and `F1@0.70 = 0.9310` (e.g., `TEST-F6-01`, `IoU = 7/12 = 0.583` in `reports/window_v2/s6_formal_experiment/casebook.md`) show that aggregation closure does not eliminate lookback spillover already inside `B1` signals.
-4. Across 100 behavioral invariance variants (20 source scenarios x 5 transforms), `B0-B3` are 20/20 invariant under row shuffling, valid retransmissions, identity renaming, and unrelated background logs, while a `+3` minute clock shift changes `B0` on 15/20 scenarios (`B1-B3` stay 20/20 invariant).
+On the 160 test trajectories, switching from fixed buckets to sliding windows raised recall from 0.4598 to 0.9195. It also produced 485 duplicate alerts. Event-level micro-F1 fell by 0.1373 (95% CI [−0.1798, −0.0915]).
+
+Grouping signals that shared a login ID (`B2`) removed the duplicates. Micro-F1 rose by 0.4362 over `B0` (95% CI [+0.3786, +0.4893]), with zero false alarms on negative scenarios. In 12 cases, two nearby bursts shared enough evidence to merge into one predicted event.
+
+On the development set, limiting total event duration to 1,200 or 1,800 seconds split long bursts and still allowed nearby bursts to merge. Closing an event after a 180-second gap between signals helped separate all 12 pairs in the test set. Micro-F1 rose by 0.0357 over `B2` (95% CI [+0.0233, +0.0485]). Some alerts still included logins from the earlier burst because the detector could look back 600 seconds. At the stricter IoU threshold of 0.70, F1 was 0.9310. [Worked examples](../../reports/window_v2/s6_formal_experiment/casebook.md)
+
+Shuffling rows, retransmitting records, renaming identities, or adding unrelated traffic gave the same results on all 20 source scenarios for every method. Moving the clock forward three minutes changed the fixed-bucket result in 15 of the 20. The three sliding-window methods gave the same results after the shift.
 
 ## 4. Complexity Benchmark (`B2_naive` vs `B2_opt`)
 
